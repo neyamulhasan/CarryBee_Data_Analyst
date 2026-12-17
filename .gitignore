@@ -1,2 +1,29 @@
-# Ignore local context files
+# Local confidential context & raw datasets (not for public upload)
 context/
+data/
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Temporary build files
+*.tmp
+*.log

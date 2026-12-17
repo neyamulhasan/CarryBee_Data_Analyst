@@ -1,0 +1,6102 @@
+{
+  "metadata": {
+    "case_company": "Delivery - On The Go (CarryBee Express Ltd)",
+    "operational_period": "2026-10-13 to 2026-10-26",
+    "forecast_period": "2026-10-27 to 2026-11-23",
+    "standard_daily_attempts": 40,
+    "target_utilisation": 0.85,
+    "budget_cap_bdt": 70000
+  },
+  "hubs": [
+    {
+      "hub_id": "H01",
+      "hub_name": "Greenfield",
+      "cluster": "Cluster A",
+      "w1_agents": 11,
+      "w2_agents": 10
+    },
+    {
+      "hub_id": "H02",
+      "hub_name": "Lakeview",
+      "cluster": "Cluster A",
+      "w1_agents": 11,
+      "w2_agents": 11
+    },
+    {
+      "hub_id": "H03",
+      "hub_name": "Riverside",
+      "cluster": "Cluster B",
+      "w1_agents": 12,
+      "w2_agents": 12
+    },
+    {
+      "hub_id": "H04",
+      "hub_name": "Hillcrest",
+      "cluster": "Cluster B",
+      "w1_agents": 9,
+      "w2_agents": 9
+    },
+    {
+      "hub_id": "H05",
+      "hub_name": "Brookside",
+      "cluster": "Cluster C",
+      "w1_agents": 11,
+      "w2_agents": 11
+    },
+    {
+      "hub_id": "H06",
+      "hub_name": "Westwood",
+      "cluster": "Cluster C",
+      "w1_agents": 10,
+      "w2_agents": 9
+    }
+  ],
+  "daily_hub": [
+    {
+      "date": "2026-10-13",
+      "hub_id": "H01",
+      "worked_agent_days": 11,
+      "assigned_attempts": 266,
+      "delivered_attempts": 228,
+      "hold_attempts": 26,
+      "agent_side_holds": 9,
+      "customer_side_holds": 17,
+      "returned_attempts": 12,
+      "labor_cost_bdt": 6954.0,
+      "hold_cost_bdt": 780.0,
+      "return_cost_bdt": 660.0,
+      "total_cost_bdt": 8394.0,
+      "orders_created": 266,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H02",
+      "worked_agent_days": 11,
+      "assigned_attempts": 221,
+      "delivered_attempts": 196,
+      "hold_attempts": 21,
+      "agent_side_holds": 6,
+      "customer_side_holds": 15,
+      "returned_attempts": 4,
+      "labor_cost_bdt": 6814.0,
+      "hold_cost_bdt": 630.0,
+      "return_cost_bdt": 220.0,
+      "total_cost_bdt": 7664.0,
+      "orders_created": 221,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H03",
+      "worked_agent_days": 12,
+      "assigned_attempts": 262,
+      "delivered_attempts": 174,
+      "hold_attempts": 76,
+      "agent_side_holds": 51,
+      "customer_side_holds": 25,
+      "returned_attempts": 12,
+      "labor_cost_bdt": 7366.0,
+      "hold_cost_bdt": 2280.0,
+      "return_cost_bdt": 660.0,
+      "total_cost_bdt": 10306.0,
+      "orders_created": 262,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H04",
+      "worked_agent_days": 9,
+      "assigned_attempts": 262,
+      "delivered_attempts": 220,
+      "hold_attempts": 28,
+      "agent_side_holds": 6,
+      "customer_side_holds": 22,
+      "returned_attempts": 14,
+      "labor_cost_bdt": 5920.0,
+      "hold_cost_bdt": 840.0,
+      "return_cost_bdt": 770.0,
+      "total_cost_bdt": 7530.0,
+      "orders_created": 262,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H05",
+      "worked_agent_days": 8,
+      "assigned_attempts": 257,
+      "delivered_attempts": 206,
+      "hold_attempts": 25,
+      "agent_side_holds": 8,
+      "customer_side_holds": 17,
+      "returned_attempts": 26,
+      "labor_cost_bdt": 5396.0,
+      "hold_cost_bdt": 750.0,
+      "return_cost_bdt": 1430.0,
+      "total_cost_bdt": 7576.0,
+      "orders_created": 257,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H06",
+      "worked_agent_days": 9,
+      "assigned_attempts": 241,
+      "delivered_attempts": 220,
+      "hold_attempts": 17,
+      "agent_side_holds": 2,
+      "customer_side_holds": 15,
+      "returned_attempts": 4,
+      "labor_cost_bdt": 5794.0,
+      "hold_cost_bdt": 510.0,
+      "return_cost_bdt": 220.0,
+      "total_cost_bdt": 6524.0,
+      "orders_created": 241,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H01",
+      "worked_agent_days": 10,
+      "assigned_attempts": 278,
+      "delivered_attempts": 243,
+      "hold_attempts": 26,
+      "agent_side_holds": 7,
+      "customer_side_holds": 19,
+      "returned_attempts": 9,
+      "labor_cost_bdt": 6486.0,
+      "hold_cost_bdt": 780.0,
+      "return_cost_bdt": 495.0,
+      "total_cost_bdt": 7761.0,
+      "orders_created": 252,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H02",
+      "worked_agent_days": 9,
+      "assigned_attempts": 241,
+      "delivered_attempts": 209,
+      "hold_attempts": 20,
+      "agent_side_holds": 2,
+      "customer_side_holds": 18,
+      "returned_attempts": 12,
+      "labor_cost_bdt": 5864.0,
+      "hold_cost_bdt": 600.0,
+      "return_cost_bdt": 660.0,
+      "total_cost_bdt": 7124.0,
+      "orders_created": 220,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H03",
+      "worked_agent_days": 12,
+      "assigned_attempts": 330,
+      "delivered_attempts": 213,
+      "hold_attempts": 106,
+      "agent_side_holds": 67,
+      "customer_side_holds": 39,
+      "returned_attempts": 11,
+      "labor_cost_bdt": 7240.0,
+      "hold_cost_bdt": 3180.0,
+      "return_cost_bdt": 605.0,
+      "total_cost_bdt": 11025.0,
+      "orders_created": 254,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H04",
+      "worked_agent_days": 9,
+      "assigned_attempts": 278,
+      "delivered_attempts": 248,
+      "hold_attempts": 17,
+      "agent_side_holds": 3,
+      "customer_side_holds": 14,
+      "returned_attempts": 13,
+      "labor_cost_bdt": 6186.0,
+      "hold_cost_bdt": 510.0,
+      "return_cost_bdt": 715.0,
+      "total_cost_bdt": 7411.0,
+      "orders_created": 250,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H05",
+      "worked_agent_days": 10,
+      "assigned_attempts": 286,
+      "delivered_attempts": 234,
+      "hold_attempts": 20,
+      "agent_side_holds": 7,
+      "customer_side_holds": 13,
+      "returned_attempts": 32,
+      "labor_cost_bdt": 6514.0,
+      "hold_cost_bdt": 600.0,
+      "return_cost_bdt": 1760.0,
+      "total_cost_bdt": 8874.0,
+      "orders_created": 261,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H06",
+      "worked_agent_days": 9,
+      "assigned_attempts": 276,
+      "delivered_attempts": 252,
+      "hold_attempts": 18,
+      "agent_side_holds": 5,
+      "customer_side_holds": 13,
+      "returned_attempts": 6,
+      "labor_cost_bdt": 5878.0,
+      "hold_cost_bdt": 540.0,
+      "return_cost_bdt": 330.0,
+      "total_cost_bdt": 6748.0,
+      "orders_created": 259,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H01",
+      "worked_agent_days": 11,
+      "assigned_attempts": 274,
+      "delivered_attempts": 249,
+      "hold_attempts": 17,
+      "agent_side_holds": 4,
+      "customer_side_holds": 13,
+      "returned_attempts": 8,
+      "labor_cost_bdt": 6870.0,
+      "hold_cost_bdt": 510.0,
+      "return_cost_bdt": 440.0,
+      "total_cost_bdt": 7820.0,
+      "orders_created": 248,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H02",
+      "worked_agent_days": 11,
+      "assigned_attempts": 245,
+      "delivered_attempts": 216,
+      "hold_attempts": 21,
+      "agent_side_holds": 2,
+      "customer_side_holds": 19,
+      "returned_attempts": 8,
+      "labor_cost_bdt": 6982.0,
+      "hold_cost_bdt": 630.0,
+      "return_cost_bdt": 440.0,
+      "total_cost_bdt": 8052.0,
+      "orders_created": 225,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H03",
+      "worked_agent_days": 12,
+      "assigned_attempts": 364,
+      "delivered_attempts": 237,
+      "hold_attempts": 94,
+      "agent_side_holds": 63,
+      "customer_side_holds": 31,
+      "returned_attempts": 33,
+      "labor_cost_bdt": 7338.0,
+      "hold_cost_bdt": 2820.0,
+      "return_cost_bdt": 1815.0,
+      "total_cost_bdt": 11973.0,
+      "orders_created": 258,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H04",
+      "worked_agent_days": 9,
+      "assigned_attempts": 280,
+      "delivered_attempts": 243,
+      "hold_attempts": 26,
+      "agent_side_holds": 5,
+      "customer_side_holds": 21,
+      "returned_attempts": 11,
+      "labor_cost_bdt": 6144.0,
+      "hold_cost_bdt": 780.0,
+      "return_cost_bdt": 605.0,
+      "total_cost_bdt": 7529.0,
+      "orders_created": 263,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H05",
+      "worked_agent_days": 11,
+      "assigned_attempts": 282,
+      "delivered_attempts": 229,
+      "hold_attempts": 26,
+      "agent_side_holds": 8,
+      "customer_side_holds": 18,
+      "returned_attempts": 27,
+      "labor_cost_bdt": 6814.0,
+      "hold_cost_bdt": 780.0,
+      "return_cost_bdt": 1485.0,
+      "total_cost_bdt": 9079.0,
+      "orders_created": 262,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H06",
+      "worked_agent_days": 9,
+      "assigned_attempts": 269,
+      "delivered_attempts": 239,
+      "hold_attempts": 20,
+      "agent_side_holds": 4,
+      "customer_side_holds": 16,
+      "returned_attempts": 10,
+      "labor_cost_bdt": 5976.0,
+      "hold_cost_bdt": 600.0,
+      "return_cost_bdt": 550.0,
+      "total_cost_bdt": 7126.0,
+      "orders_created": 251,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H01",
+      "worked_agent_days": 11,
+      "assigned_attempts": 266,
+      "delivered_attempts": 236,
+      "hold_attempts": 23,
+      "agent_side_holds": 3,
+      "customer_side_holds": 20,
+      "returned_attempts": 7,
+      "labor_cost_bdt": 7094.0,
+      "hold_cost_bdt": 690.0,
+      "return_cost_bdt": 385.0,
+      "total_cost_bdt": 8169.0,
+      "orders_created": 249,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H02",
+      "worked_agent_days": 11,
+      "assigned_attempts": 248,
+      "delivered_attempts": 217,
+      "hold_attempts": 23,
+      "agent_side_holds": 5,
+      "customer_side_holds": 18,
+      "returned_attempts": 8,
+      "labor_cost_bdt": 6786.0,
+      "hold_cost_bdt": 690.0,
+      "return_cost_bdt": 440.0,
+      "total_cost_bdt": 7916.0,
+      "orders_created": 227,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H03",
+      "worked_agent_days": 12,
+      "assigned_attempts": 333,
+      "delivered_attempts": 216,
+      "hold_attempts": 89,
+      "agent_side_holds": 54,
+      "customer_side_holds": 35,
+      "returned_attempts": 28,
+      "labor_cost_bdt": 7268.0,
+      "hold_cost_bdt": 2670.0,
+      "return_cost_bdt": 1540.0,
+      "total_cost_bdt": 11478.0,
+      "orders_created": 239,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H04",
+      "worked_agent_days": 9,
+      "assigned_attempts": 288,
+      "delivered_attempts": 252,
+      "hold_attempts": 20,
+      "agent_side_holds": 3,
+      "customer_side_holds": 17,
+      "returned_attempts": 16,
+      "labor_cost_bdt": 6284.0,
+      "hold_cost_bdt": 600.0,
+      "return_cost_bdt": 880.0,
+      "total_cost_bdt": 7764.0,
+      "orders_created": 262,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H05",
+      "worked_agent_days": 11,
+      "assigned_attempts": 310,
+      "delivered_attempts": 246,
+      "hold_attempts": 25,
+      "agent_side_holds": 6,
+      "customer_side_holds": 19,
+      "returned_attempts": 39,
+      "labor_cost_bdt": 6926.0,
+      "hold_cost_bdt": 750.0,
+      "return_cost_bdt": 2145.0,
+      "total_cost_bdt": 9821.0,
+      "orders_created": 284,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H06",
+      "worked_agent_days": 10,
+      "assigned_attempts": 269,
+      "delivered_attempts": 243,
+      "hold_attempts": 17,
+      "agent_side_holds": 4,
+      "customer_side_holds": 13,
+      "returned_attempts": 9,
+      "labor_cost_bdt": 6458.0,
+      "hold_cost_bdt": 510.0,
+      "return_cost_bdt": 495.0,
+      "total_cost_bdt": 7463.0,
+      "orders_created": 249,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H01",
+      "worked_agent_days": 10,
+      "assigned_attempts": 275,
+      "delivered_attempts": 243,
+      "hold_attempts": 21,
+      "agent_side_holds": 8,
+      "customer_side_holds": 13,
+      "returned_attempts": 11,
+      "labor_cost_bdt": 6290.0,
+      "hold_cost_bdt": 630.0,
+      "return_cost_bdt": 605.0,
+      "total_cost_bdt": 7525.0,
+      "orders_created": 252,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H02",
+      "worked_agent_days": 11,
+      "assigned_attempts": 228,
+      "delivered_attempts": 201,
+      "hold_attempts": 14,
+      "agent_side_holds": 6,
+      "customer_side_holds": 8,
+      "returned_attempts": 13,
+      "labor_cost_bdt": 6996.0,
+      "hold_cost_bdt": 420.0,
+      "return_cost_bdt": 715.0,
+      "total_cost_bdt": 8131.0,
+      "orders_created": 205,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H03",
+      "worked_agent_days": 12,
+      "assigned_attempts": 331,
+      "delivered_attempts": 232,
+      "hold_attempts": 74,
+      "agent_side_holds": 45,
+      "customer_side_holds": 29,
+      "returned_attempts": 25,
+      "labor_cost_bdt": 7548.0,
+      "hold_cost_bdt": 2220.0,
+      "return_cost_bdt": 1375.0,
+      "total_cost_bdt": 11143.0,
+      "orders_created": 242,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H04",
+      "worked_agent_days": 9,
+      "assigned_attempts": 276,
+      "delivered_attempts": 246,
+      "hold_attempts": 15,
+      "agent_side_holds": 4,
+      "customer_side_holds": 11,
+      "returned_attempts": 15,
+      "labor_cost_bdt": 5948.0,
+      "hold_cost_bdt": 450.0,
+      "return_cost_bdt": 825.0,
+      "total_cost_bdt": 7223.0,
+      "orders_created": 256,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H05",
+      "worked_agent_days": 11,
+      "assigned_attempts": 302,
+      "delivered_attempts": 245,
+      "hold_attempts": 21,
+      "agent_side_holds": 4,
+      "customer_side_holds": 17,
+      "returned_attempts": 36,
+      "labor_cost_bdt": 7080.0,
+      "hold_cost_bdt": 630.0,
+      "return_cost_bdt": 1980.0,
+      "total_cost_bdt": 9690.0,
+      "orders_created": 277,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H06",
+      "worked_agent_days": 10,
+      "assigned_attempts": 271,
+      "delivered_attempts": 236,
+      "hold_attempts": 20,
+      "agent_side_holds": 2,
+      "customer_side_holds": 18,
+      "returned_attempts": 15,
+      "labor_cost_bdt": 6542.0,
+      "hold_cost_bdt": 600.0,
+      "return_cost_bdt": 825.0,
+      "total_cost_bdt": 7967.0,
+      "orders_created": 254,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H01",
+      "worked_agent_days": 11,
+      "assigned_attempts": 291,
+      "delivered_attempts": 261,
+      "hold_attempts": 21,
+      "agent_side_holds": 1,
+      "customer_side_holds": 20,
+      "returned_attempts": 9,
+      "labor_cost_bdt": 6968.0,
+      "hold_cost_bdt": 630.0,
+      "return_cost_bdt": 495.0,
+      "total_cost_bdt": 8093.0,
+      "orders_created": 270,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H02",
+      "worked_agent_days": 10,
+      "assigned_attempts": 235,
+      "delivered_attempts": 215,
+      "hold_attempts": 15,
+      "agent_side_holds": 2,
+      "customer_side_holds": 13,
+      "returned_attempts": 5,
+      "labor_cost_bdt": 6262.0,
+      "hold_cost_bdt": 450.0,
+      "return_cost_bdt": 275.0,
+      "total_cost_bdt": 6987.0,
+      "orders_created": 221,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H03",
+      "worked_agent_days": 11,
+      "assigned_attempts": 314,
+      "delivered_attempts": 202,
+      "hold_attempts": 85,
+      "agent_side_holds": 61,
+      "customer_side_holds": 24,
+      "returned_attempts": 27,
+      "labor_cost_bdt": 6856.0,
+      "hold_cost_bdt": 2550.0,
+      "return_cost_bdt": 1485.0,
+      "total_cost_bdt": 10891.0,
+      "orders_created": 240,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H04",
+      "worked_agent_days": 8,
+      "assigned_attempts": 274,
+      "delivered_attempts": 227,
+      "hold_attempts": 31,
+      "agent_side_holds": 7,
+      "customer_side_holds": 24,
+      "returned_attempts": 16,
+      "labor_cost_bdt": 5466.0,
+      "hold_cost_bdt": 930.0,
+      "return_cost_bdt": 880.0,
+      "total_cost_bdt": 7276.0,
+      "orders_created": 259,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H05",
+      "worked_agent_days": 11,
+      "assigned_attempts": 281,
+      "delivered_attempts": 230,
+      "hold_attempts": 22,
+      "agent_side_holds": 9,
+      "customer_side_holds": 13,
+      "returned_attempts": 29,
+      "labor_cost_bdt": 6856.0,
+      "hold_cost_bdt": 660.0,
+      "return_cost_bdt": 1595.0,
+      "total_cost_bdt": 9111.0,
+      "orders_created": 260,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H06",
+      "worked_agent_days": 10,
+      "assigned_attempts": 285,
+      "delivered_attempts": 258,
+      "hold_attempts": 15,
+      "agent_side_holds": 5,
+      "customer_side_holds": 10,
+      "returned_attempts": 12,
+      "labor_cost_bdt": 6458.0,
+      "hold_cost_bdt": 450.0,
+      "return_cost_bdt": 660.0,
+      "total_cost_bdt": 7568.0,
+      "orders_created": 265,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H01",
+      "worked_agent_days": 11,
+      "assigned_attempts": 275,
+      "delivered_attempts": 238,
+      "hold_attempts": 25,
+      "agent_side_holds": 3,
+      "customer_side_holds": 22,
+      "returned_attempts": 12,
+      "labor_cost_bdt": 6996.0,
+      "hold_cost_bdt": 750.0,
+      "return_cost_bdt": 660.0,
+      "total_cost_bdt": 8406.0,
+      "orders_created": 254,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H02",
+      "worked_agent_days": 11,
+      "assigned_attempts": 229,
+      "delivered_attempts": 215,
+      "hold_attempts": 7,
+      "agent_side_holds": 1,
+      "customer_side_holds": 6,
+      "returned_attempts": 7,
+      "labor_cost_bdt": 7024.0,
+      "hold_cost_bdt": 210.0,
+      "return_cost_bdt": 385.0,
+      "total_cost_bdt": 7619.0,
+      "orders_created": 214,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H03",
+      "worked_agent_days": 12,
+      "assigned_attempts": 347,
+      "delivered_attempts": 224,
+      "hold_attempts": 103,
+      "agent_side_holds": 65,
+      "customer_side_holds": 38,
+      "returned_attempts": 20,
+      "labor_cost_bdt": 7422.0,
+      "hold_cost_bdt": 3090.0,
+      "return_cost_bdt": 1100.0,
+      "total_cost_bdt": 11612.0,
+      "orders_created": 262,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H04",
+      "worked_agent_days": 9,
+      "assigned_attempts": 285,
+      "delivered_attempts": 251,
+      "hold_attempts": 24,
+      "agent_side_holds": 5,
+      "customer_side_holds": 19,
+      "returned_attempts": 10,
+      "labor_cost_bdt": 5948.0,
+      "hold_cost_bdt": 720.0,
+      "return_cost_bdt": 550.0,
+      "total_cost_bdt": 7218.0,
+      "orders_created": 254,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H05",
+      "worked_agent_days": 10,
+      "assigned_attempts": 305,
+      "delivered_attempts": 241,
+      "hold_attempts": 32,
+      "agent_side_holds": 8,
+      "customer_side_holds": 24,
+      "returned_attempts": 32,
+      "labor_cost_bdt": 6500.0,
+      "hold_cost_bdt": 960.0,
+      "return_cost_bdt": 1760.0,
+      "total_cost_bdt": 9220.0,
+      "orders_created": 283,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H06",
+      "worked_agent_days": 10,
+      "assigned_attempts": 259,
+      "delivered_attempts": 239,
+      "hold_attempts": 17,
+      "agent_side_holds": 2,
+      "customer_side_holds": 15,
+      "returned_attempts": 3,
+      "labor_cost_bdt": 6486.0,
+      "hold_cost_bdt": 510.0,
+      "return_cost_bdt": 165.0,
+      "total_cost_bdt": 7161.0,
+      "orders_created": 244,
+      "week": "Week 1"
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H01",
+      "worked_agent_days": 10,
+      "assigned_attempts": 371,
+      "delivered_attempts": 334,
+      "hold_attempts": 24,
+      "agent_side_holds": 5,
+      "customer_side_holds": 19,
+      "returned_attempts": 13,
+      "labor_cost_bdt": 7270.0,
+      "hold_cost_bdt": 720.0,
+      "return_cost_bdt": 715.0,
+      "total_cost_bdt": 8705.0,
+      "orders_created": 346,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H02",
+      "worked_agent_days": 11,
+      "assigned_attempts": 238,
+      "delivered_attempts": 213,
+      "hold_attempts": 17,
+      "agent_side_holds": 2,
+      "customer_side_holds": 15,
+      "returned_attempts": 8,
+      "labor_cost_bdt": 6884.0,
+      "hold_cost_bdt": 510.0,
+      "return_cost_bdt": 440.0,
+      "total_cost_bdt": 7834.0,
+      "orders_created": 231,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H03",
+      "worked_agent_days": 11,
+      "assigned_attempts": 414,
+      "delivered_attempts": 260,
+      "hold_attempts": 125,
+      "agent_side_holds": 73,
+      "customer_side_holds": 52,
+      "returned_attempts": 29,
+      "labor_cost_bdt": 7248.0,
+      "hold_cost_bdt": 3750.0,
+      "return_cost_bdt": 1595.0,
+      "total_cost_bdt": 12593.0,
+      "orders_created": 311,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H04",
+      "worked_agent_days": 9,
+      "assigned_attempts": 327,
+      "delivered_attempts": 287,
+      "hold_attempts": 21,
+      "agent_side_holds": 1,
+      "customer_side_holds": 20,
+      "returned_attempts": 19,
+      "labor_cost_bdt": 6452.0,
+      "hold_cost_bdt": 630.0,
+      "return_cost_bdt": 1045.0,
+      "total_cost_bdt": 8127.0,
+      "orders_created": 303,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H05",
+      "worked_agent_days": 11,
+      "assigned_attempts": 334,
+      "delivered_attempts": 267,
+      "hold_attempts": 28,
+      "agent_side_holds": 9,
+      "customer_side_holds": 19,
+      "returned_attempts": 39,
+      "labor_cost_bdt": 7220.0,
+      "hold_cost_bdt": 840.0,
+      "return_cost_bdt": 2145.0,
+      "total_cost_bdt": 10205.0,
+      "orders_created": 302,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H06",
+      "worked_agent_days": 9,
+      "assigned_attempts": 272,
+      "delivered_attempts": 238,
+      "hold_attempts": 23,
+      "agent_side_holds": 3,
+      "customer_side_holds": 20,
+      "returned_attempts": 11,
+      "labor_cost_bdt": 5948.0,
+      "hold_cost_bdt": 690.0,
+      "return_cost_bdt": 605.0,
+      "total_cost_bdt": 7243.0,
+      "orders_created": 255,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H01",
+      "worked_agent_days": 10,
+      "assigned_attempts": 373,
+      "delivered_attempts": 333,
+      "hold_attempts": 23,
+      "agent_side_holds": 4,
+      "customer_side_holds": 19,
+      "returned_attempts": 17,
+      "labor_cost_bdt": 7144.0,
+      "hold_cost_bdt": 690.0,
+      "return_cost_bdt": 935.0,
+      "total_cost_bdt": 8769.0,
+      "orders_created": 349,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H02",
+      "worked_agent_days": 11,
+      "assigned_attempts": 246,
+      "delivered_attempts": 215,
+      "hold_attempts": 19,
+      "agent_side_holds": 5,
+      "customer_side_holds": 14,
+      "returned_attempts": 12,
+      "labor_cost_bdt": 6996.0,
+      "hold_cost_bdt": 570.0,
+      "return_cost_bdt": 660.0,
+      "total_cost_bdt": 8226.0,
+      "orders_created": 229,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H03",
+      "worked_agent_days": 12,
+      "assigned_attempts": 432,
+      "delivered_attempts": 294,
+      "hold_attempts": 115,
+      "agent_side_holds": 73,
+      "customer_side_holds": 42,
+      "returned_attempts": 23,
+      "labor_cost_bdt": 7646.0,
+      "hold_cost_bdt": 3450.0,
+      "return_cost_bdt": 1265.0,
+      "total_cost_bdt": 12361.0,
+      "orders_created": 307,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H04",
+      "worked_agent_days": 8,
+      "assigned_attempts": 349,
+      "delivered_attempts": 307,
+      "hold_attempts": 20,
+      "agent_side_holds": 3,
+      "customer_side_holds": 17,
+      "returned_attempts": 22,
+      "labor_cost_bdt": 6488.0,
+      "hold_cost_bdt": 600.0,
+      "return_cost_bdt": 1210.0,
+      "total_cost_bdt": 8298.0,
+      "orders_created": 328,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H05",
+      "worked_agent_days": 10,
+      "assigned_attempts": 318,
+      "delivered_attempts": 255,
+      "hold_attempts": 27,
+      "agent_side_holds": 5,
+      "customer_side_holds": 22,
+      "returned_attempts": 36,
+      "labor_cost_bdt": 6612.0,
+      "hold_cost_bdt": 810.0,
+      "return_cost_bdt": 1980.0,
+      "total_cost_bdt": 9402.0,
+      "orders_created": 290,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H06",
+      "worked_agent_days": 9,
+      "assigned_attempts": 289,
+      "delivered_attempts": 258,
+      "hold_attempts": 23,
+      "agent_side_holds": 6,
+      "customer_side_holds": 17,
+      "returned_attempts": 8,
+      "labor_cost_bdt": 6004.0,
+      "hold_cost_bdt": 690.0,
+      "return_cost_bdt": 440.0,
+      "total_cost_bdt": 7134.0,
+      "orders_created": 266,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H01",
+      "worked_agent_days": 10,
+      "assigned_attempts": 351,
+      "delivered_attempts": 303,
+      "hold_attempts": 30,
+      "agent_side_holds": 7,
+      "customer_side_holds": 23,
+      "returned_attempts": 18,
+      "labor_cost_bdt": 6668.0,
+      "hold_cost_bdt": 900.0,
+      "return_cost_bdt": 990.0,
+      "total_cost_bdt": 8558.0,
+      "orders_created": 328,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H02",
+      "worked_agent_days": 10,
+      "assigned_attempts": 252,
+      "delivered_attempts": 222,
+      "hold_attempts": 15,
+      "agent_side_holds": 2,
+      "customer_side_holds": 13,
+      "returned_attempts": 15,
+      "labor_cost_bdt": 6248.0,
+      "hold_cost_bdt": 450.0,
+      "return_cost_bdt": 825.0,
+      "total_cost_bdt": 7523.0,
+      "orders_created": 233,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H03",
+      "worked_agent_days": 12,
+      "assigned_attempts": 415,
+      "delivered_attempts": 257,
+      "hold_attempts": 123,
+      "agent_side_holds": 92,
+      "customer_side_holds": 31,
+      "returned_attempts": 35,
+      "labor_cost_bdt": 7660.0,
+      "hold_cost_bdt": 3690.0,
+      "return_cost_bdt": 1925.0,
+      "total_cost_bdt": 13275.0,
+      "orders_created": 300,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H04",
+      "worked_agent_days": 9,
+      "assigned_attempts": 336,
+      "delivered_attempts": 301,
+      "hold_attempts": 22,
+      "agent_side_holds": 5,
+      "customer_side_holds": 17,
+      "returned_attempts": 13,
+      "labor_cost_bdt": 6732.0,
+      "hold_cost_bdt": 660.0,
+      "return_cost_bdt": 715.0,
+      "total_cost_bdt": 8107.0,
+      "orders_created": 316,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H05",
+      "worked_agent_days": 11,
+      "assigned_attempts": 304,
+      "delivered_attempts": 248,
+      "hold_attempts": 21,
+      "agent_side_holds": 7,
+      "customer_side_holds": 14,
+      "returned_attempts": 35,
+      "labor_cost_bdt": 6562.0,
+      "hold_cost_bdt": 630.0,
+      "return_cost_bdt": 1925.0,
+      "total_cost_bdt": 9117.0,
+      "orders_created": 277,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H06",
+      "worked_agent_days": 7,
+      "assigned_attempts": 296,
+      "delivered_attempts": 268,
+      "hold_attempts": 16,
+      "agent_side_holds": 2,
+      "customer_side_holds": 14,
+      "returned_attempts": 12,
+      "labor_cost_bdt": 4928.0,
+      "hold_cost_bdt": 480.0,
+      "return_cost_bdt": 660.0,
+      "total_cost_bdt": 6068.0,
+      "orders_created": 273,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H01",
+      "worked_agent_days": 9,
+      "assigned_attempts": 374,
+      "delivered_attempts": 327,
+      "hold_attempts": 28,
+      "agent_side_holds": 5,
+      "customer_side_holds": 23,
+      "returned_attempts": 19,
+      "labor_cost_bdt": 6340.0,
+      "hold_cost_bdt": 840.0,
+      "return_cost_bdt": 1045.0,
+      "total_cost_bdt": 8225.0,
+      "orders_created": 344,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H02",
+      "worked_agent_days": 11,
+      "assigned_attempts": 249,
+      "delivered_attempts": 221,
+      "hold_attempts": 17,
+      "agent_side_holds": 2,
+      "customer_side_holds": 15,
+      "returned_attempts": 11,
+      "labor_cost_bdt": 7024.0,
+      "hold_cost_bdt": 510.0,
+      "return_cost_bdt": 605.0,
+      "total_cost_bdt": 8139.0,
+      "orders_created": 234,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H03",
+      "worked_agent_days": 12,
+      "assigned_attempts": 426,
+      "delivered_attempts": 267,
+      "hold_attempts": 132,
+      "agent_side_holds": 89,
+      "customer_side_holds": 43,
+      "returned_attempts": 27,
+      "labor_cost_bdt": 7842.0,
+      "hold_cost_bdt": 3960.0,
+      "return_cost_bdt": 1485.0,
+      "total_cost_bdt": 13287.0,
+      "orders_created": 303,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H04",
+      "worked_agent_days": 9,
+      "assigned_attempts": 343,
+      "delivered_attempts": 298,
+      "hold_attempts": 31,
+      "agent_side_holds": 4,
+      "customer_side_holds": 27,
+      "returned_attempts": 14,
+      "labor_cost_bdt": 6438.0,
+      "hold_cost_bdt": 930.0,
+      "return_cost_bdt": 770.0,
+      "total_cost_bdt": 8138.0,
+      "orders_created": 321,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H05",
+      "worked_agent_days": 11,
+      "assigned_attempts": 304,
+      "delivered_attempts": 250,
+      "hold_attempts": 26,
+      "agent_side_holds": 6,
+      "customer_side_holds": 20,
+      "returned_attempts": 28,
+      "labor_cost_bdt": 6996.0,
+      "hold_cost_bdt": 780.0,
+      "return_cost_bdt": 1540.0,
+      "total_cost_bdt": 9316.0,
+      "orders_created": 283,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H06",
+      "worked_agent_days": 9,
+      "assigned_attempts": 291,
+      "delivered_attempts": 261,
+      "hold_attempts": 16,
+      "agent_side_holds": 7,
+      "customer_side_holds": 9,
+      "returned_attempts": 14,
+      "labor_cost_bdt": 6130.0,
+      "hold_cost_bdt": 480.0,
+      "return_cost_bdt": 770.0,
+      "total_cost_bdt": 7380.0,
+      "orders_created": 275,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H01",
+      "worked_agent_days": 10,
+      "assigned_attempts": 341,
+      "delivered_attempts": 311,
+      "hold_attempts": 18,
+      "agent_side_holds": 3,
+      "customer_side_holds": 15,
+      "returned_attempts": 12,
+      "labor_cost_bdt": 6864.0,
+      "hold_cost_bdt": 540.0,
+      "return_cost_bdt": 660.0,
+      "total_cost_bdt": 8064.0,
+      "orders_created": 313,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H02",
+      "worked_agent_days": 10,
+      "assigned_attempts": 252,
+      "delivered_attempts": 224,
+      "hold_attempts": 17,
+      "agent_side_holds": 5,
+      "customer_side_holds": 12,
+      "returned_attempts": 11,
+      "labor_cost_bdt": 6430.0,
+      "hold_cost_bdt": 510.0,
+      "return_cost_bdt": 605.0,
+      "total_cost_bdt": 7545.0,
+      "orders_created": 235,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H03",
+      "worked_agent_days": 11,
+      "assigned_attempts": 458,
+      "delivered_attempts": 292,
+      "hold_attempts": 137,
+      "agent_side_holds": 82,
+      "customer_side_holds": 55,
+      "returned_attempts": 29,
+      "labor_cost_bdt": 7304.0,
+      "hold_cost_bdt": 4110.0,
+      "return_cost_bdt": 1595.0,
+      "total_cost_bdt": 13009.0,
+      "orders_created": 326,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H04",
+      "worked_agent_days": 9,
+      "assigned_attempts": 365,
+      "delivered_attempts": 315,
+      "hold_attempts": 28,
+      "agent_side_holds": 9,
+      "customer_side_holds": 19,
+      "returned_attempts": 22,
+      "labor_cost_bdt": 6956.0,
+      "hold_cost_bdt": 840.0,
+      "return_cost_bdt": 1210.0,
+      "total_cost_bdt": 9006.0,
+      "orders_created": 334,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H05",
+      "worked_agent_days": 10,
+      "assigned_attempts": 316,
+      "delivered_attempts": 253,
+      "hold_attempts": 30,
+      "agent_side_holds": 7,
+      "customer_side_holds": 23,
+      "returned_attempts": 33,
+      "labor_cost_bdt": 6570.0,
+      "hold_cost_bdt": 900.0,
+      "return_cost_bdt": 1815.0,
+      "total_cost_bdt": 9285.0,
+      "orders_created": 290,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H06",
+      "worked_agent_days": 8,
+      "assigned_attempts": 290,
+      "delivered_attempts": 255,
+      "hold_attempts": 20,
+      "agent_side_holds": 4,
+      "customer_side_holds": 16,
+      "returned_attempts": 15,
+      "labor_cost_bdt": 5410.0,
+      "hold_cost_bdt": 600.0,
+      "return_cost_bdt": 825.0,
+      "total_cost_bdt": 6835.0,
+      "orders_created": 274,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H01",
+      "worked_agent_days": 10,
+      "assigned_attempts": 332,
+      "delivered_attempts": 300,
+      "hold_attempts": 19,
+      "agent_side_holds": 5,
+      "customer_side_holds": 14,
+      "returned_attempts": 13,
+      "labor_cost_bdt": 6822.0,
+      "hold_cost_bdt": 570.0,
+      "return_cost_bdt": 715.0,
+      "total_cost_bdt": 8107.0,
+      "orders_created": 314,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H02",
+      "worked_agent_days": 11,
+      "assigned_attempts": 254,
+      "delivered_attempts": 221,
+      "hold_attempts": 24,
+      "agent_side_holds": 8,
+      "customer_side_holds": 16,
+      "returned_attempts": 9,
+      "labor_cost_bdt": 7024.0,
+      "hold_cost_bdt": 720.0,
+      "return_cost_bdt": 495.0,
+      "total_cost_bdt": 8239.0,
+      "orders_created": 237,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H03",
+      "worked_agent_days": 12,
+      "assigned_attempts": 457,
+      "delivered_attempts": 308,
+      "hold_attempts": 126,
+      "agent_side_holds": 83,
+      "customer_side_holds": 43,
+      "returned_attempts": 23,
+      "labor_cost_bdt": 8066.0,
+      "hold_cost_bdt": 3780.0,
+      "return_cost_bdt": 1265.0,
+      "total_cost_bdt": 13111.0,
+      "orders_created": 320,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H04",
+      "worked_agent_days": 9,
+      "assigned_attempts": 350,
+      "delivered_attempts": 303,
+      "hold_attempts": 31,
+      "agent_side_holds": 11,
+      "customer_side_holds": 20,
+      "returned_attempts": 16,
+      "labor_cost_bdt": 6690.0,
+      "hold_cost_bdt": 930.0,
+      "return_cost_bdt": 880.0,
+      "total_cost_bdt": 8500.0,
+      "orders_created": 322,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H05",
+      "worked_agent_days": 11,
+      "assigned_attempts": 321,
+      "delivered_attempts": 258,
+      "hold_attempts": 27,
+      "agent_side_holds": 10,
+      "customer_side_holds": 17,
+      "returned_attempts": 36,
+      "labor_cost_bdt": 7066.0,
+      "hold_cost_bdt": 810.0,
+      "return_cost_bdt": 1980.0,
+      "total_cost_bdt": 9856.0,
+      "orders_created": 291,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H06",
+      "worked_agent_days": 9,
+      "assigned_attempts": 288,
+      "delivered_attempts": 253,
+      "hold_attempts": 24,
+      "agent_side_holds": 4,
+      "customer_side_holds": 20,
+      "returned_attempts": 11,
+      "labor_cost_bdt": 5808.0,
+      "hold_cost_bdt": 720.0,
+      "return_cost_bdt": 605.0,
+      "total_cost_bdt": 7133.0,
+      "orders_created": 268,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H01",
+      "worked_agent_days": 10,
+      "assigned_attempts": 340,
+      "delivered_attempts": 302,
+      "hold_attempts": 26,
+      "agent_side_holds": 3,
+      "customer_side_holds": 23,
+      "returned_attempts": 12,
+      "labor_cost_bdt": 6836.0,
+      "hold_cost_bdt": 780.0,
+      "return_cost_bdt": 660.0,
+      "total_cost_bdt": 8276.0,
+      "orders_created": 321,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H02",
+      "worked_agent_days": 11,
+      "assigned_attempts": 239,
+      "delivered_attempts": 216,
+      "hold_attempts": 14,
+      "agent_side_holds": 2,
+      "customer_side_holds": 12,
+      "returned_attempts": 9,
+      "labor_cost_bdt": 6982.0,
+      "hold_cost_bdt": 420.0,
+      "return_cost_bdt": 495.0,
+      "total_cost_bdt": 7897.0,
+      "orders_created": 215,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H03",
+      "worked_agent_days": 12,
+      "assigned_attempts": 449,
+      "delivered_attempts": 303,
+      "hold_attempts": 116,
+      "agent_side_holds": 71,
+      "customer_side_holds": 45,
+      "returned_attempts": 30,
+      "labor_cost_bdt": 7716.0,
+      "hold_cost_bdt": 3480.0,
+      "return_cost_bdt": 1650.0,
+      "total_cost_bdt": 12846.0,
+      "orders_created": 323,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H04",
+      "worked_agent_days": 8,
+      "assigned_attempts": 346,
+      "delivered_attempts": 300,
+      "hold_attempts": 29,
+      "agent_side_holds": 7,
+      "customer_side_holds": 22,
+      "returned_attempts": 17,
+      "labor_cost_bdt": 6320.0,
+      "hold_cost_bdt": 870.0,
+      "return_cost_bdt": 935.0,
+      "total_cost_bdt": 8125.0,
+      "orders_created": 315,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H05",
+      "worked_agent_days": 11,
+      "assigned_attempts": 305,
+      "delivered_attempts": 249,
+      "hold_attempts": 27,
+      "agent_side_holds": 5,
+      "customer_side_holds": 22,
+      "returned_attempts": 29,
+      "labor_cost_bdt": 6870.0,
+      "hold_cost_bdt": 810.0,
+      "return_cost_bdt": 1595.0,
+      "total_cost_bdt": 9275.0,
+      "orders_created": 278,
+      "week": "Week 2"
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H06",
+      "worked_agent_days": 8,
+      "assigned_attempts": 299,
+      "delivered_attempts": 261,
+      "hold_attempts": 24,
+      "agent_side_holds": 4,
+      "customer_side_holds": 20,
+      "returned_attempts": 14,
+      "labor_cost_bdt": 5284.0,
+      "hold_cost_bdt": 720.0,
+      "return_cost_bdt": 770.0,
+      "total_cost_bdt": 6774.0,
+      "orders_created": 275,
+      "week": "Week 2"
+    }
+  ],
+  "daily_hold_reasons": [
+    {
+      "date": "2026-10-13",
+      "hub_id": "H01",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H01",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H01",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H01",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 8
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H01",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H01",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H02",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H02",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H02",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 8
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H02",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H02",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H03",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H03",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 10
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H03",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H03",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 14
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H03",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 33
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H03",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 8
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H04",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H04",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 8
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H04",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 11
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H04",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H04",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H05",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H05",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H05",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H05",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 8
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H05",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H05",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H06",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H06",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H06",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 7
+    },
+    {
+      "date": "2026-10-13",
+      "hub_id": "H06",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H01",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H01",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H01",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 7
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H01",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 10
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H01",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H01",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H02",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H02",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H02",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 8
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H02",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 8
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H03",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H03",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 16
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H03",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 13
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H03",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 20
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H03",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 32
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H03",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 19
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H04",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H04",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H04",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H04",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H04",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H05",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H05",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H05",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H05",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 8
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H05",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H05",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H06",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H06",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H06",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 7
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H06",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-14",
+      "hub_id": "H06",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H01",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H01",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H01",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H01",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H01",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H02",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H02",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H02",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H02",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 8
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H03",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H03",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 13
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H03",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H03",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 22
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H03",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 27
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H03",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 23
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H04",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H04",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 7
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H04",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 8
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H04",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H04",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H05",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H05",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H05",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H05",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 13
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H05",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H05",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H06",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H06",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H06",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H06",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 11
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H06",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-15",
+      "hub_id": "H06",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H01",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H01",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H01",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H01",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 12
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H01",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H02",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H02",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H02",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H02",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H02",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H03",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 7
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H03",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 11
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H03",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 7
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H03",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 21
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H03",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 29
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H03",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 14
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H04",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H04",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H04",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 10
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H04",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H04",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H05",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H05",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H05",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H05",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 13
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H05",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H05",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H06",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H06",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H06",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H06",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-16",
+      "hub_id": "H06",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H01",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H01",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H01",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H01",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 7
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H01",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H01",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H02",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H02",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H02",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H02",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H02",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H03",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 10
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H03",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 8
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H03",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 8
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H03",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 11
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H03",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 23
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H03",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 14
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H04",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H04",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H04",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H04",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H04",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H05",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H05",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H05",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 11
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H05",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H05",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H06",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H06",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H06",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 9
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H06",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-17",
+      "hub_id": "H06",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H01",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H01",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 10
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H01",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 7
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H01",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H02",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H02",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H02",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 7
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H02",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H02",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H03",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H03",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 8
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H03",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 10
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H03",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 11
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H03",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 41
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H03",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 12
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H04",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H04",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H04",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 7
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H04",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 12
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H04",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H04",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H05",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H05",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H05",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H05",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 7
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H05",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H05",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H06",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H06",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H06",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H06",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H06",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-18",
+      "hub_id": "H06",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H01",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 8
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H01",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 7
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H01",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 7
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H01",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H01",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H02",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H02",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H02",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H02",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H03",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H03",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 17
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H03",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 14
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H03",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 18
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H03",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 35
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H03",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 13
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H04",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H04",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H04",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H04",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 11
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H04",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H05",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H05",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H05",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 9
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H05",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 12
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H05",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H05",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H06",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H06",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H06",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 7
+    },
+    {
+      "date": "2026-10-19",
+      "hub_id": "H06",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H01",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H01",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H01",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H01",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 9
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H01",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H02",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H02",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H02",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H02",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 12
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H03",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 10
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H03",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 14
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H03",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 15
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H03",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 27
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H03",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 37
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H03",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 22
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H04",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H04",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H04",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 11
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H04",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H05",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 7
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H05",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H05",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H05",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 11
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H05",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H05",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H06",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H06",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H06",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 12
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H06",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-20",
+      "hub_id": "H06",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H01",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H01",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H01",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H01",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 11
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H01",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H02",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H02",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H02",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H02",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H02",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H02",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H03",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 8
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H03",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 16
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H03",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 14
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H03",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 20
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H03",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 44
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H03",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 13
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H04",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H04",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H04",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 10
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H04",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H04",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H05",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H05",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H05",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 10
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H05",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 9
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H05",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H05",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H06",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H06",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H06",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H06",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 9
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H06",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-21",
+      "hub_id": "H06",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H01",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H01",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H01",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 7
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H01",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 11
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H01",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H01",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H02",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H02",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H02",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H02",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 7
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H02",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H03",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H03",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 20
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H03",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 8
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H03",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 17
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H03",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 54
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H03",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 18
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H04",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H04",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H04",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 9
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H04",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H04",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H05",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H05",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H05",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 9
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H05",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H05",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H06",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H06",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H06",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-22",
+      "hub_id": "H06",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H01",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H01",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H01",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H01",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 14
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H01",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H01",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H02",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H02",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H02",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H02",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H02",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H03",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H03",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 21
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H03",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 12
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H03",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 25
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H03",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 45
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H03",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 23
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H04",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H04",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H04",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 9
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H04",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 16
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H04",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H04",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H05",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H05",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H05",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H05",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 12
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H05",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H05",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H06",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H06",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H06",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H06",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H06",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-23",
+      "hub_id": "H06",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H01",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H01",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H01",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H01",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H02",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H02",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H02",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H02",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H02",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H02",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H03",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H03",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 12
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H03",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 21
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H03",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 28
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H03",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 49
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H03",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 21
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H04",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H04",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H04",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H04",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 10
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H04",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H05",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H05",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 9
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H05",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 10
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H05",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H05",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H06",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H06",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H06",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H06",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 7
+    },
+    {
+      "date": "2026-10-24",
+      "hub_id": "H06",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H01",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H01",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H01",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H01",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 8
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H01",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H01",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H02",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H02",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H02",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H02",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 8
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H02",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H02",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H03",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 12
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H03",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 21
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H03",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 12
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H03",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 19
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H03",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 42
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H03",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 20
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H04",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H04",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H04",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 8
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H04",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 9
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H04",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 7
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H04",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H05",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H05",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H05",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H05",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 12
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H05",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H05",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H06",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H06",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H06",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H06",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 13
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H06",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-25",
+      "hub_id": "H06",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H01",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H01",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H01",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 7
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H01",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 14
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H01",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H02",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H02",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H02",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H02",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 8
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H02",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H03",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 15
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H03",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 15
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H03",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 10
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H03",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 20
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H03",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 41
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H03",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 15
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H04",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H04",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H04",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H04",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 12
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H04",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 1
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H04",
+      "hold_reason": "Not Attempted",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H05",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 5
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H05",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H05",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 6
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H05",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 11
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H05",
+      "hold_reason": "Late Dispatch",
+      "hold_category": "Agent-Side",
+      "count": 2
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H06",
+      "hold_reason": "Address Incomplete",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H06",
+      "hold_reason": "Agent Time Shortage",
+      "hold_category": "Agent-Side",
+      "count": 4
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H06",
+      "hold_reason": "Customer Rescheduled",
+      "hold_category": "Customer-Side",
+      "count": 3
+    },
+    {
+      "date": "2026-10-26",
+      "hub_id": "H06",
+      "hold_reason": "Customer Unreachable",
+      "hold_category": "Customer-Side",
+      "count": 14
+    }
+  ],
+  "held_order_fates": [
+    {
+      "hub_id": "H01",
+      "total_held_orders": 303,
+      "finally_delivered": 269,
+      "finally_returned": 8,
+      "still_on_hold": 26
+    },
+    {
+      "hub_id": "H02",
+      "total_held_orders": 228,
+      "finally_delivered": 204,
+      "finally_returned": 10,
+      "still_on_hold": 14
+    },
+    {
+      "hub_id": "H03",
+      "total_held_orders": 1184,
+      "finally_delivered": 903,
+      "finally_returned": 165,
+      "still_on_hold": 116
+    },
+    {
+      "hub_id": "H04",
+      "total_held_orders": 316,
+      "finally_delivered": 272,
+      "finally_returned": 15,
+      "still_on_hold": 29
+    },
+    {
+      "hub_id": "H05",
+      "total_held_orders": 324,
+      "finally_delivered": 260,
+      "finally_returned": 37,
+      "still_on_hold": 27
+    },
+    {
+      "hub_id": "H06",
+      "total_held_orders": 244,
+      "finally_delivered": 210,
+      "finally_returned": 10,
+      "still_on_hold": 24
+    }
+  ],
+  "agent_returns": [
+    {
+      "agent_id": "A1045",
+      "hub_id": "H05",
+      "hub_name": "Brookside",
+      "cluster": "Cluster C",
+      "salary_type": "Variable",
+      "tenure_days": 463,
+      "active_status": "Active",
+      "assigned_attempts": 349,
+      "delivered_attempts": 231,
+      "hold_attempts": 24,
+      "returned_attempts": 94,
+      "return_ratio_pct": 26.93
+    },
+    {
+      "agent_id": "A1050",
+      "hub_id": "H05",
+      "hub_name": "Brookside",
+      "cluster": "Cluster C",
+      "salary_type": "Fixed",
+      "tenure_days": 20,
+      "active_status": "Active",
+      "assigned_attempts": 334,
+      "delivered_attempts": 228,
+      "hold_attempts": 30,
+      "returned_attempts": 76,
+      "return_ratio_pct": 22.75
+    },
+    {
+      "agent_id": "A1046",
+      "hub_id": "H05",
+      "hub_name": "Brookside",
+      "cluster": "Cluster C",
+      "salary_type": "Fixed",
+      "tenure_days": 647,
+      "active_status": "Active",
+      "assigned_attempts": 414,
+      "delivered_attempts": 295,
+      "hold_attempts": 28,
+      "returned_attempts": 91,
+      "return_ratio_pct": 21.98
+    },
+    {
+      "agent_id": "A1047",
+      "hub_id": "H05",
+      "hub_name": "Brookside",
+      "cluster": "Cluster C",
+      "salary_type": "Variable",
+      "tenure_days": 526,
+      "active_status": "Active",
+      "assigned_attempts": 413,
+      "delivered_attempts": 301,
+      "hold_attempts": 40,
+      "returned_attempts": 72,
+      "return_ratio_pct": 17.43
+    },
+    {
+      "agent_id": "A1023",
+      "hub_id": "H03",
+      "hub_name": "Riverside",
+      "cluster": "Cluster B",
+      "salary_type": "Variable",
+      "tenure_days": 201,
+      "active_status": "Active",
+      "assigned_attempts": 480,
+      "delivered_attempts": 310,
+      "hold_attempts": 131,
+      "returned_attempts": 39,
+      "return_ratio_pct": 8.13
+    },
+    {
+      "agent_id": "A1034",
+      "hub_id": "H03",
+      "hub_name": "Riverside",
+      "cluster": "Cluster B",
+      "salary_type": "Variable",
+      "tenure_days": 803,
+      "active_status": "Active",
+      "assigned_attempts": 475,
+      "delivered_attempts": 304,
+      "hold_attempts": 134,
+      "returned_attempts": 37,
+      "return_ratio_pct": 7.79
+    },
+    {
+      "agent_id": "A1031",
+      "hub_id": "H03",
+      "hub_name": "Riverside",
+      "cluster": "Cluster B",
+      "salary_type": "Fixed",
+      "tenure_days": 343,
+      "active_status": "Active",
+      "assigned_attempts": 431,
+      "delivered_attempts": 275,
+      "hold_attempts": 124,
+      "returned_attempts": 32,
+      "return_ratio_pct": 7.42
+    },
+    {
+      "agent_id": "A1026",
+      "hub_id": "H03",
+      "hub_name": "Riverside",
+      "cluster": "Cluster B",
+      "salary_type": "Fixed",
+      "tenure_days": 903,
+      "active_status": "Active",
+      "assigned_attempts": 361,
+      "delivered_attempts": 237,
+      "hold_attempts": 98,
+      "returned_attempts": 26,
+      "return_ratio_pct": 7.2
+    },
+    {
+      "agent_id": "A1048",
+      "hub_id": "H05",
+      "hub_name": "Brookside",
+      "cluster": "Cluster C",
+      "salary_type": "Variable",
+      "tenure_days": 772,
+      "active_status": "Active",
+      "assigned_attempts": 457,
+      "delivered_attempts": 384,
+      "hold_attempts": 41,
+      "returned_attempts": 32,
+      "return_ratio_pct": 7.0
+    },
+    {
+      "agent_id": "A1029",
+      "hub_id": "H03",
+      "hub_name": "Riverside",
+      "cluster": "Cluster B",
+      "salary_type": "Fixed",
+      "tenure_days": 292,
+      "active_status": "Active",
+      "assigned_attempts": 431,
+      "delivered_attempts": 281,
+      "hold_attempts": 120,
+      "returned_attempts": 30,
+      "return_ratio_pct": 6.96
+    },
+    {
+      "agent_id": "A1030",
+      "hub_id": "H03",
+      "hub_name": "Riverside",
+      "cluster": "Cluster B",
+      "salary_type": "Variable",
+      "tenure_days": 969,
+      "active_status": "Active",
+      "assigned_attempts": 431,
+      "delivered_attempts": 264,
+      "hold_attempts": 137,
+      "returned_attempts": 30,
+      "return_ratio_pct": 6.96
+    },
+    {
+      "agent_id": "A1033",
+      "hub_id": "H03",
+      "hub_name": "Riverside",
+      "cluster": "Cluster B",
+      "salary_type": "Fixed",
+      "tenure_days": 892,
+      "active_status": "Active",
+      "assigned_attempts": 449,
+      "delivered_attempts": 304,
+      "hold_attempts": 114,
+      "returned_attempts": 31,
+      "return_ratio_pct": 6.9
+    },
+    {
+      "agent_id": "A1040",
+      "hub_id": "H04",
+      "hub_name": "Hillcrest",
+      "cluster": "Cluster B",
+      "salary_type": "Variable",
+      "tenure_days": 714,
+      "active_status": "Active",
+      "assigned_attempts": 474,
+      "delivered_attempts": 412,
+      "hold_attempts": 32,
+      "returned_attempts": 30,
+      "return_ratio_pct": 6.33
+    },
+    {
+      "agent_id": "A1027",
+      "hub_id": "H03",
+      "hub_name": "Riverside",
+      "cluster": "Cluster B",
+      "salary_type": "Fixed",
+      "tenure_days": 972,
+      "active_status": "Active",
+      "assigned_attempts": 476,
+      "delivered_attempts": 318,
+      "hold_attempts": 129,
+      "returned_attempts": 29,
+      "return_ratio_pct": 6.09
+    },
+    {
+      "agent_id": "A1025",
+      "hub_id": "H03",
+      "hub_name": "Riverside",
+      "cluster": "Cluster B",
+      "salary_type": "Fixed",
+      "tenure_days": 882,
+      "active_status": "Active",
+      "assigned_attempts": 446,
+      "delivered_attempts": 317,
+      "hold_attempts": 102,
+      "returned_attempts": 27,
+      "return_ratio_pct": 6.05
+    },
+    {
+      "agent_id": "A1032",
+      "hub_id": "H03",
+      "hub_name": "Riverside",
+      "cluster": "Cluster B",
+      "salary_type": "Fixed",
+      "tenure_days": 971,
+      "active_status": "Active",
+      "assigned_attempts": 447,
+      "delivered_attempts": 283,
+      "hold_attempts": 137,
+      "returned_attempts": 27,
+      "return_ratio_pct": 6.04
+    },
+    {
+      "agent_id": "A1041",
+      "hub_id": "H04",
+      "hub_name": "Hillcrest",
+      "cluster": "Cluster B",
+      "salary_type": "Variable",
+      "tenure_days": 231,
+      "active_status": "Active",
+      "assigned_attempts": 530,
+      "delivered_attempts": 460,
+      "hold_attempts": 40,
+      "returned_attempts": 30,
+      "return_ratio_pct": 5.66
+    },
+    {
+      "agent_id": "A1019",
+      "hub_id": "H02",
+      "hub_name": "Lakeview",
+      "cluster": "Cluster A",
+      "salary_type": "Fixed",
+      "tenure_days": 836,
+      "active_status": "Active",
+      "assigned_attempts": 320,
+      "delivered_attempts": 276,
+      "hold_attempts": 26,
+      "returned_attempts": 18,
+      "return_ratio_pct": 5.63
+    },
+    {
+      "agent_id": "A1039",
+      "hub_id": "H04",
+      "hub_name": "Hillcrest",
+      "cluster": "Cluster B",
+      "salary_type": "Fixed",
+      "tenure_days": 25,
+      "active_status": "Active",
+      "assigned_attempts": 444,
+      "delivered_attempts": 379,
+      "hold_attempts": 40,
+      "returned_attempts": 25,
+      "return_ratio_pct": 5.63
+    },
+    {
+      "agent_id": "A1060",
+      "hub_id": "H06",
+      "hub_name": "Westwood",
+      "cluster": "Cluster C",
+      "salary_type": "Variable",
+      "tenure_days": 399,
+      "active_status": "Active",
+      "assigned_attempts": 405,
+      "delivered_attempts": 359,
+      "hold_attempts": 24,
+      "returned_attempts": 22,
+      "return_ratio_pct": 5.43
+    },
+    {
+      "agent_id": "A1016",
+      "hub_id": "H02",
+      "hub_name": "Lakeview",
+      "cluster": "Cluster A",
+      "salary_type": "Fixed",
+      "tenure_days": 724,
+      "active_status": "Active",
+      "assigned_attempts": 263,
+      "delivered_attempts": 227,
+      "hold_attempts": 22,
+      "returned_attempts": 14,
+      "return_ratio_pct": 5.32
+    },
+    {
+      "agent_id": "A1006",
+      "hub_id": "H01",
+      "hub_name": "Greenfield",
+      "cluster": "Cluster A",
+      "salary_type": "Fixed",
+      "tenure_days": 532,
+      "active_status": "Active",
+      "assigned_attempts": 432,
+      "delivered_attempts": 381,
+      "hold_attempts": 29,
+      "returned_attempts": 22,
+      "return_ratio_pct": 5.09
+    },
+    {
+      "agent_id": "A1059",
+      "hub_id": "H06",
+      "hub_name": "Westwood",
+      "cluster": "Cluster C",
+      "salary_type": "Fixed",
+      "tenure_days": 911,
+      "active_status": "Active",
+      "assigned_attempts": 373,
+      "delivered_attempts": 321,
+      "hold_attempts": 33,
+      "returned_attempts": 19,
+      "return_ratio_pct": 5.09
+    },
+    {
+      "agent_id": "A1012",
+      "hub_id": "H02",
+      "hub_name": "Lakeview",
+      "cluster": "Cluster A",
+      "salary_type": "Fixed",
+      "tenure_days": 919,
+      "active_status": "Active",
+      "assigned_attempts": 297,
+      "delivered_attempts": 257,
+      "hold_attempts": 25,
+      "returned_attempts": 15,
+      "return_ratio_pct": 5.05
+    },
+    {
+      "agent_id": "A1053",
+      "hub_id": "H05",
+      "hub_name": "Brookside",
+      "cluster": "Cluster C",
+      "salary_type": "Variable",
+      "tenure_days": 546,
+      "active_status": "Active",
+      "assigned_attempts": 377,
+      "delivered_attempts": 324,
+      "hold_attempts": 34,
+      "returned_attempts": 19,
+      "return_ratio_pct": 5.04
+    },
+    {
+      "agent_id": "A1042",
+      "hub_id": "H04",
+      "hub_name": "Hillcrest",
+      "cluster": "Cluster B",
+      "salary_type": "Variable",
+      "tenure_days": 151,
+      "active_status": "Active",
+      "assigned_attempts": 478,
+      "delivered_attempts": 410,
+      "hold_attempts": 44,
+      "returned_attempts": 24,
+      "return_ratio_pct": 5.02
+    },
+    {
+      "agent_id": "A1028",
+      "hub_id": "H03",
+      "hub_name": "Riverside",
+      "cluster": "Cluster B",
+      "salary_type": "Fixed",
+      "tenure_days": 133,
+      "active_status": "Active",
+      "assigned_attempts": 448,
+      "delivered_attempts": 284,
+      "hold_attempts": 142,
+      "returned_attempts": 22,
+      "return_ratio_pct": 4.91
+    },
+    {
+      "agent_id": "A1008",
+      "hub_id": "H01",
+      "hub_name": "Greenfield",
+      "cluster": "Cluster A",
+      "salary_type": "Variable",
+      "tenure_days": 366,
+      "active_status": "Active",
+      "assigned_attempts": 435,
+      "delivered_attempts": 386,
+      "hold_attempts": 28,
+      "returned_attempts": 21,
+      "return_ratio_pct": 4.83
+    },
+    {
+      "agent_id": "A1009",
+      "hub_id": "H01",
+      "hub_name": "Greenfield",
+      "cluster": "Cluster A",
+      "salary_type": "Variable",
+      "tenure_days": 744,
+      "active_status": "Active",
+      "assigned_attempts": 352,
+      "delivered_attempts": 308,
+      "hold_attempts": 27,
+      "returned_attempts": 17,
+      "return_ratio_pct": 4.83
+    },
+    {
+      "agent_id": "A1024",
+      "hub_id": "H03",
+      "hub_name": "Riverside",
+      "cluster": "Cluster B",
+      "salary_type": "Variable",
+      "tenure_days": 811,
+      "active_status": "Active",
+      "assigned_attempts": 457,
+      "delivered_attempts": 302,
+      "hold_attempts": 133,
+      "returned_attempts": 22,
+      "return_ratio_pct": 4.81
+    },
+    {
+      "agent_id": "A1003",
+      "hub_id": "H01",
+      "hub_name": "Greenfield",
+      "cluster": "Cluster A",
+      "salary_type": "Fixed",
+      "tenure_days": 295,
+      "active_status": "Active",
+      "assigned_attempts": 439,
+      "delivered_attempts": 384,
+      "hold_attempts": 34,
+      "returned_attempts": 21,
+      "return_ratio_pct": 4.78
+    },
+    {
+      "agent_id": "A1035",
+      "hub_id": "H04",
+      "hub_name": "Hillcrest",
+      "cluster": "Cluster B",
+      "salary_type": "Fixed",
+      "tenure_days": 276,
+      "active_status": "Active",
+      "assigned_attempts": 526,
+      "delivered_attempts": 446,
+      "hold_attempts": 55,
+      "returned_attempts": 25,
+      "return_ratio_pct": 4.75
+    },
+    {
+      "agent_id": "A1021",
+      "hub_id": "H02",
+      "hub_name": "Lakeview",
+      "cluster": "Cluster A",
+      "salary_type": "Variable",
+      "tenure_days": 230,
+      "active_status": "Active",
+      "assigned_attempts": 296,
+      "delivered_attempts": 253,
+      "hold_attempts": 29,
+      "returned_attempts": 14,
+      "return_ratio_pct": 4.73
+    },
+    {
+      "agent_id": "A1036",
+      "hub_id": "H04",
+      "hub_name": "Hillcrest",
+      "cluster": "Cluster B",
+      "salary_type": "Variable",
+      "tenure_days": 481,
+      "active_status": "Active",
+      "assigned_attempts": 490,
+      "delivered_attempts": 433,
+      "hold_attempts": 34,
+      "returned_attempts": 23,
+      "return_ratio_pct": 4.69
+    },
+    {
+      "agent_id": "A1038",
+      "hub_id": "H04",
+      "hub_name": "Hillcrest",
+      "cluster": "Cluster B",
+      "salary_type": "Variable",
+      "tenure_days": 530,
+      "active_status": "Active",
+      "assigned_attempts": 432,
+      "delivered_attempts": 379,
+      "hold_attempts": 33,
+      "returned_attempts": 20,
+      "return_ratio_pct": 4.63
+    },
+    {
+      "agent_id": "A1011",
+      "hub_id": "H01",
+      "hub_name": "Greenfield",
+      "cluster": "Cluster A",
+      "salary_type": "Fixed",
+      "tenure_days": 1000,
+      "active_status": "Inactive",
+      "assigned_attempts": 152,
+      "delivered_attempts": 133,
+      "hold_attempts": 12,
+      "returned_attempts": 7,
+      "return_ratio_pct": 4.61
+    },
+    {
+      "agent_id": "A1049",
+      "hub_id": "H05",
+      "hub_name": "Brookside",
+      "cluster": "Cluster C",
+      "salary_type": "Fixed",
+      "tenure_days": 301,
+      "active_status": "Active",
+      "assigned_attempts": 349,
+      "delivered_attempts": 303,
+      "hold_attempts": 30,
+      "returned_attempts": 16,
+      "return_ratio_pct": 4.58
+    },
+    {
+      "agent_id": "A1063",
+      "hub_id": "H06",
+      "hub_name": "Westwood",
+      "cluster": "Cluster C",
+      "salary_type": "Fixed",
+      "tenure_days": 490,
+      "active_status": "Active",
+      "assigned_attempts": 395,
+      "delivered_attempts": 352,
+      "hold_attempts": 25,
+      "returned_attempts": 18,
+      "return_ratio_pct": 4.56
+    },
+    {
+      "agent_id": "A1052",
+      "hub_id": "H05",
+      "hub_name": "Brookside",
+      "cluster": "Cluster C",
+      "salary_type": "Fixed",
+      "tenure_days": 525,
+      "active_status": "Active",
+      "assigned_attempts": 399,
+      "delivered_attempts": 347,
+      "hold_attempts": 34,
+      "returned_attempts": 18,
+      "return_ratio_pct": 4.51
+    },
+    {
+      "agent_id": "A1037",
+      "hub_id": "H04",
+      "hub_name": "Hillcrest",
+      "cluster": "Cluster B",
+      "salary_type": "Variable",
+      "tenure_days": 393,
+      "active_status": "Active",
+      "assigned_attempts": 488,
+      "delivered_attempts": 432,
+      "hold_attempts": 35,
+      "returned_attempts": 21,
+      "return_ratio_pct": 4.3
+    },
+    {
+      "agent_id": "A1014",
+      "hub_id": "H02",
+      "hub_name": "Lakeview",
+      "cluster": "Cluster A",
+      "salary_type": "Fixed",
+      "tenure_days": 515,
+      "active_status": "Active",
+      "assigned_attempts": 283,
+      "delivered_attempts": 249,
+      "hold_attempts": 22,
+      "returned_attempts": 12,
+      "return_ratio_pct": 4.24
+    },
+    {
+      "agent_id": "A1043",
+      "hub_id": "H04",
+      "hub_name": "Hillcrest",
+      "cluster": "Cluster B",
+      "salary_type": "Variable",
+      "tenure_days": 857,
+      "active_status": "Active",
+      "assigned_attempts": 497,
+      "delivered_attempts": 447,
+      "hold_attempts": 30,
+      "returned_attempts": 20,
+      "return_ratio_pct": 4.02
+    },
+    {
+      "agent_id": "A1058",
+      "hub_id": "H06",
+      "hub_name": "Westwood",
+      "cluster": "Cluster C",
+      "salary_type": "Fixed",
+      "tenure_days": 615,
+      "active_status": "Active",
+      "assigned_attempts": 398,
+      "delivered_attempts": 366,
+      "hold_attempts": 16,
+      "returned_attempts": 16,
+      "return_ratio_pct": 4.02
+    },
+    {
+      "agent_id": "A1064",
+      "hub_id": "H06",
+      "hub_name": "Westwood",
+      "cluster": "Cluster C",
+      "salary_type": "Fixed",
+      "tenure_days": 718,
+      "active_status": "Inactive",
+      "assigned_attempts": 150,
+      "delivered_attempts": 134,
+      "hold_attempts": 10,
+      "returned_attempts": 6,
+      "return_ratio_pct": 4.0
+    },
+    {
+      "agent_id": "A1017",
+      "hub_id": "H02",
+      "hub_name": "Lakeview",
+      "cluster": "Cluster A",
+      "salary_type": "Variable",
+      "tenure_days": 786,
+      "active_status": "Active",
+      "assigned_attempts": 348,
+      "delivered_attempts": 318,
+      "hold_attempts": 17,
+      "returned_attempts": 13,
+      "return_ratio_pct": 3.74
+    },
+    {
+      "agent_id": "A1044",
+      "hub_id": "H05",
+      "hub_name": "Brookside",
+      "cluster": "Cluster C",
+      "salary_type": "Variable",
+      "tenure_days": 862,
+      "active_status": "Active",
+      "assigned_attempts": 325,
+      "delivered_attempts": 289,
+      "hold_attempts": 24,
+      "returned_attempts": 12,
+      "return_ratio_pct": 3.69
+    },
+    {
+      "agent_id": "A1005",
+      "hub_id": "H01",
+      "hub_name": "Greenfield",
+      "cluster": "Cluster A",
+      "salary_type": "Fixed",
+      "tenure_days": 479,
+      "active_status": "Active",
+      "assigned_attempts": 425,
+      "delivered_attempts": 384,
+      "hold_attempts": 26,
+      "returned_attempts": 15,
+      "return_ratio_pct": 3.53
+    },
+    {
+      "agent_id": "A1054",
+      "hub_id": "H05",
+      "hub_name": "Brookside",
+      "cluster": "Cluster C",
+      "salary_type": "Variable",
+      "tenure_days": 677,
+      "active_status": "Active",
+      "assigned_attempts": 397,
+      "delivered_attempts": 346,
+      "hold_attempts": 37,
+      "returned_attempts": 14,
+      "return_ratio_pct": 3.53
+    },
+    {
+      "agent_id": "A1010",
+      "hub_id": "H01",
+      "hub_name": "Greenfield",
+      "cluster": "Cluster A",
+      "salary_type": "Fixed",
+      "tenure_days": 354,
+      "active_status": "Active",
+      "assigned_attempts": 421,
+      "delivered_attempts": 378,
+      "hold_attempts": 29,
+      "returned_attempts": 14,
+      "return_ratio_pct": 3.33
+    },
+    {
+      "agent_id": "A1020",
+      "hub_id": "H02",
+      "hub_name": "Lakeview",
+      "cluster": "Cluster A",
+      "salary_type": "Variable",
+      "tenure_days": 785,
+      "active_status": "Active",
+      "assigned_attempts": 306,
+      "delivered_attempts": 273,
+      "hold_attempts": 23,
+      "returned_attempts": 10,
+      "return_ratio_pct": 3.27
+    },
+    {
+      "agent_id": "A1055",
+      "hub_id": "H06",
+      "hub_name": "Westwood",
+      "cluster": "Cluster C",
+      "salary_type": "Fixed",
+      "tenure_days": 197,
+      "active_status": "Active",
+      "assigned_attempts": 429,
+      "delivered_attempts": 392,
+      "hold_attempts": 23,
+      "returned_attempts": 14,
+      "return_ratio_pct": 3.26
+    },
+    {
+      "agent_id": "A1007",
+      "hub_id": "H01",
+      "hub_name": "Greenfield",
+      "cluster": "Cluster A",
+      "salary_type": "Fixed",
+      "tenure_days": 418,
+      "active_status": "Active",
+      "assigned_attempts": 431,
+      "delivered_attempts": 392,
+      "hold_attempts": 25,
+      "returned_attempts": 14,
+      "return_ratio_pct": 3.25
+    },
+    {
+      "agent_id": "A1004",
+      "hub_id": "H01",
+      "hub_name": "Greenfield",
+      "cluster": "Cluster A",
+      "salary_type": "Variable",
+      "tenure_days": 923,
+      "active_status": "Active",
+      "assigned_attempts": 473,
+      "delivered_attempts": 414,
+      "hold_attempts": 44,
+      "returned_attempts": 15,
+      "return_ratio_pct": 3.17
+    },
+    {
+      "agent_id": "A1051",
+      "hub_id": "H05",
+      "hub_name": "Brookside",
+      "cluster": "Cluster C",
+      "salary_type": "Variable",
+      "tenure_days": 461,
+      "active_status": "Active",
+      "assigned_attempts": 411,
+      "delivered_attempts": 363,
+      "hold_attempts": 35,
+      "returned_attempts": 13,
+      "return_ratio_pct": 3.16
+    },
+    {
+      "agent_id": "A1002",
+      "hub_id": "H01",
+      "hub_name": "Greenfield",
+      "cluster": "Cluster A",
+      "salary_type": "Fixed",
+      "tenure_days": 289,
+      "active_status": "Active",
+      "assigned_attempts": 413,
+      "delivered_attempts": 363,
+      "hold_attempts": 37,
+      "returned_attempts": 13,
+      "return_ratio_pct": 3.15
+    },
+    {
+      "agent_id": "A1013",
+      "hub_id": "H02",
+      "hub_name": "Lakeview",
+      "cluster": "Cluster A",
+      "salary_type": "Fixed",
+      "tenure_days": 585,
+      "active_status": "Active",
+      "assigned_attempts": 323,
+      "delivered_attempts": 290,
+      "hold_attempts": 23,
+      "returned_attempts": 10,
+      "return_ratio_pct": 3.1
+    },
+    {
+      "agent_id": "A1018",
+      "hub_id": "H02",
+      "hub_name": "Lakeview",
+      "cluster": "Cluster A",
+      "salary_type": "Fixed",
+      "tenure_days": 799,
+      "active_status": "Active",
+      "assigned_attempts": 291,
+      "delivered_attempts": 270,
+      "hold_attempts": 12,
+      "returned_attempts": 9,
+      "return_ratio_pct": 3.09
+    },
+    {
+      "agent_id": "A1001",
+      "hub_id": "H01",
+      "hub_name": "Greenfield",
+      "cluster": "Cluster A",
+      "salary_type": "Variable",
+      "tenure_days": 445,
+      "active_status": "Active",
+      "assigned_attempts": 434,
+      "delivered_attempts": 385,
+      "hold_attempts": 36,
+      "returned_attempts": 13,
+      "return_ratio_pct": 3.0
+    },
+    {
+      "agent_id": "A1056",
+      "hub_id": "H06",
+      "hub_name": "Westwood",
+      "cluster": "Cluster C",
+      "salary_type": "Variable",
+      "tenure_days": 809,
+      "active_status": "Active",
+      "assigned_attempts": 438,
+      "delivered_attempts": 402,
+      "hold_attempts": 23,
+      "returned_attempts": 13,
+      "return_ratio_pct": 2.97
+    },
+    {
+      "agent_id": "A1057",
+      "hub_id": "H06",
+      "hub_name": "Westwood",
+      "cluster": "Cluster C",
+      "salary_type": "Fixed",
+      "tenure_days": 1025,
+      "active_status": "Active",
+      "assigned_attempts": 480,
+      "delivered_attempts": 419,
+      "hold_attempts": 47,
+      "returned_attempts": 14,
+      "return_ratio_pct": 2.92
+    },
+    {
+      "agent_id": "A1061",
+      "hub_id": "H06",
+      "hub_name": "Westwood",
+      "cluster": "Cluster C",
+      "salary_type": "Fixed",
+      "tenure_days": 538,
+      "active_status": "Active",
+      "assigned_attempts": 437,
+      "delivered_attempts": 387,
+      "hold_attempts": 38,
+      "returned_attempts": 12,
+      "return_ratio_pct": 2.75
+    },
+    {
+      "agent_id": "A1015",
+      "hub_id": "H02",
+      "hub_name": "Lakeview",
+      "cluster": "Cluster A",
+      "salary_type": "Fixed",
+      "tenure_days": 768,
+      "active_status": "Active",
+      "assigned_attempts": 339,
+      "delivered_attempts": 308,
+      "hold_attempts": 22,
+      "returned_attempts": 9,
+      "return_ratio_pct": 2.65
+    },
+    {
+      "agent_id": "A1022",
+      "hub_id": "H02",
+      "hub_name": "Lakeview",
+      "cluster": "Cluster A",
+      "salary_type": "Fixed",
+      "tenure_days": 725,
+      "active_status": "Active",
+      "assigned_attempts": 311,
+      "delivered_attempts": 280,
+      "hold_attempts": 23,
+      "returned_attempts": 8,
+      "return_ratio_pct": 2.57
+    },
+    {
+      "agent_id": "A1062",
+      "hub_id": "H06",
+      "hub_name": "Westwood",
+      "cluster": "Cluster C",
+      "salary_type": "Fixed",
+      "tenure_days": 748,
+      "active_status": "Active",
+      "assigned_attempts": 390,
+      "delivered_attempts": 349,
+      "hold_attempts": 31,
+      "returned_attempts": 10,
+      "return_ratio_pct": 2.56
+    }
+  ],
+  "forecast_weekly": [
+    {
+      "hub_id": "H01",
+      "hub_name": "Greenfield",
+      "cluster": "Cluster A",
+      "week_idx": 1,
+      "week_label": "F-Wk1 (Oct 27\u2013Nov 02)",
+      "week_start": "2026-10-27",
+      "week_end": "2026-11-02",
+      "expected_orders": 2470,
+      "att_per_order": 1.0733,
+      "expected_attempts": 2651,
+      "available_agents": 10,
+      "required_exact": 11.14,
+      "required_ceil": 12,
+      "staffing_gap": 2,
+      "status_quo_util_pct": 94.68,
+      "strategy_a_fte": 12.0,
+      "strategy_a_attempts": 2651,
+      "strategy_a_util_pct": 78.9
+    },
+    {
+      "hub_id": "H02",
+      "hub_name": "Lakeview",
+      "cluster": "Cluster A",
+      "week_idx": 1,
+      "week_label": "F-Wk1 (Oct 27\u2013Nov 02)",
+      "week_start": "2026-10-27",
+      "week_end": "2026-11-02",
+      "expected_orders": 1544,
+      "att_per_order": 1.0731,
+      "expected_attempts": 1657,
+      "available_agents": 11,
+      "required_exact": 6.96,
+      "required_ceil": 7,
+      "staffing_gap": -4,
+      "status_quo_util_pct": 53.79,
+      "strategy_a_fte": 9.0,
+      "strategy_a_attempts": 1657,
+      "strategy_a_util_pct": 65.75
+    },
+    {
+      "hub_id": "H03",
+      "hub_name": "Riverside",
+      "cluster": "Cluster B",
+      "week_idx": 1,
+      "week_label": "F-Wk1 (Oct 27\u2013Nov 02)",
+      "week_start": "2026-10-27",
+      "week_end": "2026-11-02",
+      "expected_orders": 2170,
+      "att_per_order": 1.3509,
+      "expected_attempts": 2932,
+      "available_agents": 12,
+      "required_exact": 12.32,
+      "required_ceil": 13,
+      "staffing_gap": 1,
+      "status_quo_util_pct": 87.25,
+      "strategy_a_fte": 12.0,
+      "strategy_a_attempts": 2932,
+      "strategy_a_util_pct": 87.25
+    },
+    {
+      "hub_id": "H04",
+      "hub_name": "Hillcrest",
+      "cluster": "Cluster B",
+      "week_idx": 1,
+      "week_label": "F-Wk1 (Oct 27\u2013Nov 02)",
+      "week_start": "2026-10-27",
+      "week_end": "2026-11-02",
+      "expected_orders": 2264,
+      "att_per_order": 1.0776,
+      "expected_attempts": 2440,
+      "available_agents": 9,
+      "required_exact": 10.25,
+      "required_ceil": 11,
+      "staffing_gap": 2,
+      "status_quo_util_pct": 96.81,
+      "strategy_a_fte": 10.2,
+      "strategy_a_attempts": 2440,
+      "strategy_a_util_pct": 85.42
+    },
+    {
+      "hub_id": "H05",
+      "hub_name": "Brookside",
+      "cluster": "Cluster C",
+      "week_idx": 1,
+      "week_label": "F-Wk1 (Oct 27\u2013Nov 02)",
+      "week_start": "2026-10-27",
+      "week_end": "2026-11-02",
+      "expected_orders": 1955,
+      "att_per_order": 1.0847,
+      "expected_attempts": 2121,
+      "available_agents": 11,
+      "required_exact": 8.91,
+      "required_ceil": 9,
+      "staffing_gap": -2,
+      "status_quo_util_pct": 68.85,
+      "strategy_a_fte": 11.0,
+      "strategy_a_attempts": 2121,
+      "strategy_a_util_pct": 68.85
+    },
+    {
+      "hub_id": "H06",
+      "hub_name": "Westwood",
+      "cluster": "Cluster C",
+      "week_idx": 1,
+      "week_label": "F-Wk1 (Oct 27\u2013Nov 02)",
+      "week_start": "2026-10-27",
+      "week_end": "2026-11-02",
+      "expected_orders": 1852,
+      "att_per_order": 1.0674,
+      "expected_attempts": 1977,
+      "available_agents": 9,
+      "required_exact": 8.31,
+      "required_ceil": 9,
+      "staffing_gap": 0,
+      "status_quo_util_pct": 78.45,
+      "strategy_a_fte": 9.0,
+      "strategy_a_attempts": 1977,
+      "strategy_a_util_pct": 78.45
+    },
+    {
+      "hub_id": "H01",
+      "hub_name": "Greenfield",
+      "cluster": "Cluster A",
+      "week_idx": 2,
+      "week_label": "F-Wk2 (Nov 03\u2013Nov 09)",
+      "week_start": "2026-11-03",
+      "week_end": "2026-11-09",
+      "expected_orders": 2545,
+      "att_per_order": 1.0733,
+      "expected_attempts": 2732,
+      "available_agents": 10,
+      "required_exact": 11.48,
+      "required_ceil": 12,
+      "staffing_gap": 2,
+      "status_quo_util_pct": 97.56,
+      "strategy_a_fte": 12.0,
+      "strategy_a_attempts": 2732,
+      "strategy_a_util_pct": 81.3
+    },
+    {
+      "hub_id": "H02",
+      "hub_name": "Lakeview",
+      "cluster": "Cluster A",
+      "week_idx": 2,
+      "week_label": "F-Wk2 (Nov 03\u2013Nov 09)",
+      "week_start": "2026-11-03",
+      "week_end": "2026-11-09",
+      "expected_orders": 1591,
+      "att_per_order": 1.0731,
+      "expected_attempts": 1707,
+      "available_agents": 11,
+      "required_exact": 7.17,
+      "required_ceil": 8,
+      "staffing_gap": -3,
+      "status_quo_util_pct": 55.43,
+      "strategy_a_fte": 9.0,
+      "strategy_a_attempts": 1707,
+      "strategy_a_util_pct": 67.75
+    },
+    {
+      "hub_id": "H03",
+      "hub_name": "Riverside",
+      "cluster": "Cluster B",
+      "week_idx": 2,
+      "week_label": "F-Wk2 (Nov 03\u2013Nov 09)",
+      "week_start": "2026-11-03",
+      "week_end": "2026-11-09",
+      "expected_orders": 2230,
+      "att_per_order": 1.3509,
+      "expected_attempts": 3012,
+      "available_agents": 12,
+      "required_exact": 12.66,
+      "required_ceil": 13,
+      "staffing_gap": 1,
+      "status_quo_util_pct": 89.66,
+      "strategy_a_fte": 12.0,
+      "strategy_a_attempts": 2876,
+      "strategy_a_util_pct": 85.58
+    },
+    {
+      "hub_id": "H04",
+      "hub_name": "Hillcrest",
+      "cluster": "Cluster B",
+      "week_idx": 2,
+      "week_label": "F-Wk2 (Nov 03\u2013Nov 09)",
+      "week_start": "2026-11-03",
+      "week_end": "2026-11-09",
+      "expected_orders": 2333,
+      "att_per_order": 1.0776,
+      "expected_attempts": 2514,
+      "available_agents": 9,
+      "required_exact": 10.56,
+      "required_ceil": 11,
+      "staffing_gap": 2,
+      "status_quo_util_pct": 99.77,
+      "strategy_a_fte": 11.0,
+      "strategy_a_attempts": 2514,
+      "strategy_a_util_pct": 81.63
+    },
+    {
+      "hub_id": "H05",
+      "hub_name": "Brookside",
+      "cluster": "Cluster C",
+      "week_idx": 2,
+      "week_label": "F-Wk2 (Nov 03\u2013Nov 09)",
+      "week_start": "2026-11-03",
+      "week_end": "2026-11-09",
+      "expected_orders": 2015,
+      "att_per_order": 1.0847,
+      "expected_attempts": 2186,
+      "available_agents": 11,
+      "required_exact": 9.18,
+      "required_ceil": 10,
+      "staffing_gap": -1,
+      "status_quo_util_pct": 70.96,
+      "strategy_a_fte": 11.0,
+      "strategy_a_attempts": 2186,
+      "strategy_a_util_pct": 70.96
+    },
+    {
+      "hub_id": "H06",
+      "hub_name": "Westwood",
+      "cluster": "Cluster C",
+      "week_idx": 2,
+      "week_label": "F-Wk2 (Nov 03\u2013Nov 09)",
+      "week_start": "2026-11-03",
+      "week_end": "2026-11-09",
+      "expected_orders": 1909,
+      "att_per_order": 1.0674,
+      "expected_attempts": 2038,
+      "available_agents": 9,
+      "required_exact": 8.56,
+      "required_ceil": 9,
+      "staffing_gap": 0,
+      "status_quo_util_pct": 80.86,
+      "strategy_a_fte": 9.0,
+      "strategy_a_attempts": 2038,
+      "strategy_a_util_pct": 80.86
+    },
+    {
+      "hub_id": "H01",
+      "hub_name": "Greenfield",
+      "cluster": "Cluster A",
+      "week_idx": 3,
+      "week_label": "F-Wk3 (Nov 10\u2013Nov 16)",
+      "week_start": "2026-11-10",
+      "week_end": "2026-11-16",
+      "expected_orders": 2570,
+      "att_per_order": 1.0733,
+      "expected_attempts": 2758,
+      "available_agents": 10,
+      "required_exact": 11.59,
+      "required_ceil": 12,
+      "staffing_gap": 2,
+      "status_quo_util_pct": 98.51,
+      "strategy_a_fte": 12.0,
+      "strategy_a_attempts": 2758,
+      "strategy_a_util_pct": 82.1
+    },
+    {
+      "hub_id": "H02",
+      "hub_name": "Lakeview",
+      "cluster": "Cluster A",
+      "week_idx": 3,
+      "week_label": "F-Wk3 (Nov 10\u2013Nov 16)",
+      "week_start": "2026-11-10",
+      "week_end": "2026-11-16",
+      "expected_orders": 1606,
+      "att_per_order": 1.0731,
+      "expected_attempts": 1723,
+      "available_agents": 11,
+      "required_exact": 7.24,
+      "required_ceil": 8,
+      "staffing_gap": -3,
+      "status_quo_util_pct": 55.95,
+      "strategy_a_fte": 9.0,
+      "strategy_a_attempts": 1723,
+      "strategy_a_util_pct": 68.39
+    },
+    {
+      "hub_id": "H03",
+      "hub_name": "Riverside",
+      "cluster": "Cluster B",
+      "week_idx": 3,
+      "week_label": "F-Wk3 (Nov 10\u2013Nov 16)",
+      "week_start": "2026-11-10",
+      "week_end": "2026-11-16",
+      "expected_orders": 2245,
+      "att_per_order": 1.3509,
+      "expected_attempts": 3033,
+      "available_agents": 12,
+      "required_exact": 12.74,
+      "required_ceil": 13,
+      "staffing_gap": 1,
+      "status_quo_util_pct": 90.26,
+      "strategy_a_fte": 12.0,
+      "strategy_a_attempts": 2757,
+      "strategy_a_util_pct": 82.06
+    },
+    {
+      "hub_id": "H04",
+      "hub_name": "Hillcrest",
+      "cluster": "Cluster B",
+      "week_idx": 3,
+      "week_label": "F-Wk3 (Nov 10\u2013Nov 16)",
+      "week_start": "2026-11-10",
+      "week_end": "2026-11-16",
+      "expected_orders": 2356,
+      "att_per_order": 1.0776,
+      "expected_attempts": 2539,
+      "available_agents": 9,
+      "required_exact": 10.67,
+      "required_ceil": 11,
+      "staffing_gap": 2,
+      "status_quo_util_pct": 100.75,
+      "strategy_a_fte": 11.0,
+      "strategy_a_attempts": 2539,
+      "strategy_a_util_pct": 82.43
+    },
+    {
+      "hub_id": "H05",
+      "hub_name": "Brookside",
+      "cluster": "Cluster C",
+      "week_idx": 3,
+      "week_label": "F-Wk3 (Nov 10\u2013Nov 16)",
+      "week_start": "2026-11-10",
+      "week_end": "2026-11-16",
+      "expected_orders": 2035,
+      "att_per_order": 1.0847,
+      "expected_attempts": 2207,
+      "available_agents": 11,
+      "required_exact": 9.27,
+      "required_ceil": 10,
+      "staffing_gap": -1,
+      "status_quo_util_pct": 71.67,
+      "strategy_a_fte": 11.0,
+      "strategy_a_attempts": 2207,
+      "strategy_a_util_pct": 71.67
+    },
+    {
+      "hub_id": "H06",
+      "hub_name": "Westwood",
+      "cluster": "Cluster C",
+      "week_idx": 3,
+      "week_label": "F-Wk3 (Nov 10\u2013Nov 16)",
+      "week_start": "2026-11-10",
+      "week_end": "2026-11-16",
+      "expected_orders": 1928,
+      "att_per_order": 1.0674,
+      "expected_attempts": 2058,
+      "available_agents": 9,
+      "required_exact": 8.65,
+      "required_ceil": 9,
+      "staffing_gap": 0,
+      "status_quo_util_pct": 81.67,
+      "strategy_a_fte": 9.0,
+      "strategy_a_attempts": 2058,
+      "strategy_a_util_pct": 81.67
+    },
+    {
+      "hub_id": "H01",
+      "hub_name": "Greenfield",
+      "cluster": "Cluster A",
+      "week_idx": 4,
+      "week_label": "F-Wk4 (Nov 17\u2013Nov 23)",
+      "week_start": "2026-11-17",
+      "week_end": "2026-11-23",
+      "expected_orders": 2495,
+      "att_per_order": 1.0733,
+      "expected_attempts": 2678,
+      "available_agents": 10,
+      "required_exact": 11.25,
+      "required_ceil": 12,
+      "staffing_gap": 2,
+      "status_quo_util_pct": 95.64,
+      "strategy_a_fte": 12.0,
+      "strategy_a_attempts": 2678,
+      "strategy_a_util_pct": 79.7
+    },
+    {
+      "hub_id": "H02",
+      "hub_name": "Lakeview",
+      "cluster": "Cluster A",
+      "week_idx": 4,
+      "week_label": "F-Wk4 (Nov 17\u2013Nov 23)",
+      "week_start": "2026-11-17",
+      "week_end": "2026-11-23",
+      "expected_orders": 1559,
+      "att_per_order": 1.0731,
+      "expected_attempts": 1673,
+      "available_agents": 11,
+      "required_exact": 7.03,
+      "required_ceil": 8,
+      "staffing_gap": -3,
+      "status_quo_util_pct": 54.31,
+      "strategy_a_fte": 9.0,
+      "strategy_a_attempts": 1673,
+      "strategy_a_util_pct": 66.38
+    },
+    {
+      "hub_id": "H03",
+      "hub_name": "Riverside",
+      "cluster": "Cluster B",
+      "week_idx": 4,
+      "week_label": "F-Wk4 (Nov 17\u2013Nov 23)",
+      "week_start": "2026-11-17",
+      "week_end": "2026-11-23",
+      "expected_orders": 2200,
+      "att_per_order": 1.3509,
+      "expected_attempts": 2972,
+      "available_agents": 12,
+      "required_exact": 12.49,
+      "required_ceil": 13,
+      "staffing_gap": 1,
+      "status_quo_util_pct": 88.45,
+      "strategy_a_fte": 12.0,
+      "strategy_a_attempts": 2702,
+      "strategy_a_util_pct": 80.41
+    },
+    {
+      "hub_id": "H04",
+      "hub_name": "Hillcrest",
+      "cluster": "Cluster B",
+      "week_idx": 4,
+      "week_label": "F-Wk4 (Nov 17\u2013Nov 23)",
+      "week_start": "2026-11-17",
+      "week_end": "2026-11-23",
+      "expected_orders": 2287,
+      "att_per_order": 1.0776,
+      "expected_attempts": 2464,
+      "available_agents": 9,
+      "required_exact": 10.36,
+      "required_ceil": 11,
+      "staffing_gap": 2,
+      "status_quo_util_pct": 97.8,
+      "strategy_a_fte": 11.0,
+      "strategy_a_attempts": 2464,
+      "strategy_a_util_pct": 80.02
+    },
+    {
+      "hub_id": "H05",
+      "hub_name": "Brookside",
+      "cluster": "Cluster C",
+      "week_idx": 4,
+      "week_label": "F-Wk4 (Nov 17\u2013Nov 23)",
+      "week_start": "2026-11-17",
+      "week_end": "2026-11-23",
+      "expected_orders": 1975,
+      "att_per_order": 1.0847,
+      "expected_attempts": 2142,
+      "available_agents": 11,
+      "required_exact": 9.0,
+      "required_ceil": 10,
+      "staffing_gap": -1,
+      "status_quo_util_pct": 69.56,
+      "strategy_a_fte": 11.0,
+      "strategy_a_attempts": 2142,
+      "strategy_a_util_pct": 69.56
+    },
+    {
+      "hub_id": "H06",
+      "hub_name": "Westwood",
+      "cluster": "Cluster C",
+      "week_idx": 4,
+      "week_label": "F-Wk4 (Nov 17\u2013Nov 23)",
+      "week_start": "2026-11-17",
+      "week_end": "2026-11-23",
+      "expected_orders": 1871,
+      "att_per_order": 1.0674,
+      "expected_attempts": 1997,
+      "available_agents": 9,
+      "required_exact": 8.39,
+      "required_ceil": 9,
+      "staffing_gap": 0,
+      "status_quo_util_pct": 79.25,
+      "strategy_a_fte": 9.0,
+      "strategy_a_attempts": 1997,
+      "strategy_a_util_pct": 79.25
+    }
+  ],
+  "strategy_comparison": [
+    {
+      "strategy": "Manager Request (8 Fixed Hires)",
+      "transfers": 0,
+      "new_hires": 8,
+      "hold_programme": 0,
+      "one_time_cost": 40000,
+      "month1_salary": 135200,
+      "total_cost": 175200,
+      "remaining_budget": -105200,
+      "status": "Rejected (Over Budget)"
+    },
+    {
+      "strategy": "Strategy B (2 Moves + 3 Fixed Hires)",
+      "transfers": 2,
+      "new_hires": 3,
+      "hold_programme": 0,
+      "one_time_cost": 19000,
+      "month1_salary": 50700,
+      "total_cost": 69700,
+      "remaining_budget": 300,
+      "status": "Feasible (Leaves H03 Unfixed)"
+    },
+    {
+      "strategy": "Recommended: Strategy A",
+      "transfers": 2,
+      "new_hires": 2,
+      "hold_programme": 1,
+      "one_time_cost": 29000,
+      "month1_salary": 33800,
+      "total_cost": 62800,
+      "remaining_budget": 7200,
+      "status": "Optimal (Fixes Root Causes)"
+    }
+  ]
+}
