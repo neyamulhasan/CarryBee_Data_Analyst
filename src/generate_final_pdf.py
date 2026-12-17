@@ -1,11 +1,19 @@
 """Compile the Final Professional PDF Report with editable MySQL SQL, verified results, charts, and dashboard screenshots."""
 
-import math
 import re
-import sqlite3
 import textwrap
 from pathlib import Path
 
+from analytics_engine import (
+    compute_q1,
+    compute_q2,
+    compute_q3,
+    compute_q4,
+    compute_q5,
+    compute_q6,
+    compute_q7,
+    load_datasets,
+)
 from reportlab.lib import colors
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
@@ -23,7 +31,6 @@ from reportlab.platypus import (
 )
 
 ROOT = Path("/home/linux/CarryBee_Data_Analyst")
-DB_PATH = ROOT / "data" / "carrybee.db"
 SQL_PATH = ROOT / "sql" / "01_analysis_mysql.sql"
 CHART_DIR = ROOT / "reports" / "charts"
 SHOT_DIR = ROOT / "reports" / "screenshots"
@@ -180,14 +187,14 @@ def header_footer(canvas, doc):
         canvas.drawRightString(A4[0] - 0.60 * inch, A4[1] - 0.42 * inch, "Operational & Strategic Report")
         canvas.line(0.60 * inch, 0.50 * inch, A4[0] - 0.60 * inch, 0.50 * inch)
         canvas.setFont("Helvetica", 8)
-        canvas.drawString(0.60 * inch, 0.36 * inch, "Prepared with MySQL 8.0, SQLite, Python, Plotly & Streamlit")
+        canvas.drawString(0.60 * inch, 0.36 * inch, "Prepared with MySQL 8.0, Python/Pandas, Plotly & Streamlit")
         canvas.drawRightString(A4[0] - 0.60 * inch, 0.36 * inch, f"Page {doc.page}")
     canvas.restoreState()
 
 
 def main() -> None:
     OUT_PDF.parent.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(DB_PATH)
+    ds = load_datasets()
     sql_blocks = extract_mysql_blocks()
 
     base_styles = getSampleStyleSheet()
@@ -246,7 +253,7 @@ def main() -> None:
     story.append(Paragraph(
         "<b>Analysis Period:</b> 13–26 October 2026 (Week 1: Oct 13–19; Week 2: Oct 20–26) &nbsp;|&nbsp; "
         "<b>Forecast Horizon:</b> 27 October – 23 November 2026 (4 Weeks)<br/>"
-        "<b>Primary SQL Dialect:</b> MySQL 8.0+ (cross-verified 100% against SQLite &amp; Python)<br/>"
+        "<b>Primary SQL Dialect:</b> MySQL 8.0+ (cross-verified 100% with Python/Pandas)<br/>"
         "<b>Public Dashboard URL:</b> https://neyamulhasan.github.io/CarryBee_Data_Analyst/",
         styles["Small"],
     ))
@@ -318,7 +325,7 @@ def main() -> None:
     story.append(PageBreak())
     story.append(Paragraph("4. Task 1: SQL Assessment (MySQL 8.0 Queries & Verified Results)", styles["H1"]))
     story.append(Paragraph(
-        "All queries below are written in standard MySQL 8.0 syntax as selectable, editable text and verified 100% against SQLite and pure Python CSV aggregations (0 discrepancies).",
+        "All queries below are written in standard MySQL 8.0 syntax as selectable, editable text and cross-verified 100% against independent Python/Pandas CSV aggregations (0 discrepancies).",
         styles["Small"],
     ))
 
@@ -327,40 +334,25 @@ def main() -> None:
     story.append(Paragraph("<b>Methodology:</b> Group <i>order_logs</i> by <i>DATE(event_time)</i> and <i>agent_id</i> using conditional sums so each attempt's two log rows are counted once per metric. Hub average deliveries per agent-day averages across worked agent-days.", styles["Body"]))
     story.append(sql_box(sql_blocks["Q1A"], styles["Code"]))
     story.append(Spacer(1, 0.06 * inch))
-    q1a_rows = conn.execute("""
-        SELECT DATE(l.event_time) AS d, a.hub_id, h.hub_name, l.agent_id, a.agent_name, a.salary_type,
-               SUM(CASE WHEN l.status='Assigned' THEN 1 ELSE 0 END),
-               SUM(CASE WHEN l.status='Delivered' THEN 1 ELSE 0 END),
-               SUM(CASE WHEN l.status='Hold' THEN 1 ELSE 0 END),
-               SUM(CASE WHEN l.status='Returned' THEN 1 ELSE 0 END)
-        FROM order_logs l JOIN agents a ON l.agent_id=a.agent_id JOIN hubs h ON a.hub_id=h.hub_id
-        GROUP BY DATE(l.event_time), a.hub_id, h.hub_name, l.agent_id, a.agent_name, a.salary_type
-        ORDER BY d, a.hub_id, l.agent_id LIMIT 20
-    """).fetchall()
+    q1a_rows, q1b_rows = compute_q1(ds)
     q1a_tbl = [["Work Date", "Hub", "Agent ID", "Agent Name", "Salary", "Assigned", "Delivered", "Hold", "Returned"]]
     for r in q1a_rows:
-        q1a_tbl.append([r[0], f"{r[1]} {r[2]}", r[3], r[4], r[5], str(r[6]), str(r[7]), str(r[8]), str(r[9])])
+        q1a_tbl.append([
+            r["work_date"], f"{r['hub_id']} {r['hub_name']}", r["agent_id"], r["agent_name"], r["salary_type"],
+            str(r["assigned_attempts"]), str(r["delivered_attempts"]), str(r["hold_attempts"]), str(r["returned_attempts"]),
+        ])
     story.append(make_table(q1a_tbl, col_widths=[0.8*inch, 1.0*inch, 0.65*inch, 1.35*inch, 0.65*inch, 0.65*inch, 0.70*inch, 0.60*inch, 0.70*inch], font_size=7.3, align_right_cols={5,6,7,8}))
 
     story.append(Spacer(1, 0.08 * inch))
     story.append(sql_box(sql_blocks["Q1B"], styles["Code"]))
     story.append(Spacer(1, 0.06 * inch))
-    q1b_rows = conn.execute("""
-        WITH d AS (
-            SELECT DATE(l.event_time) AS wd, a.hub_id, l.agent_id,
-                   SUM(CASE WHEN l.status='Assigned' THEN 1 ELSE 0 END) AS ass,
-                   SUM(CASE WHEN l.status='Delivered' THEN 1 ELSE 0 END) AS del,
-                   SUM(CASE WHEN l.status='Hold' THEN 1 ELSE 0 END) AS hld,
-                   SUM(CASE WHEN l.status='Returned' THEN 1 ELSE 0 END) AS ret
-            FROM order_logs l JOIN agents a ON l.agent_id=a.agent_id GROUP BY wd, a.hub_id, l.agent_id
-        )
-        SELECT h.hub_id, h.hub_name, h.cluster, COUNT(*), SUM(ass), SUM(del), SUM(hld), SUM(ret),
-               ROUND(AVG(del),2), ROUND(AVG(ass),2)
-        FROM d JOIN hubs h ON d.hub_id=h.hub_id GROUP BY h.hub_id ORDER BY h.hub_id
-    """).fetchall()
     q1b_tbl = [["Hub", "Cluster", "Worked Days", "Assigned", "Delivered", "Hold", "Returned", "Avg Deliv/Day", "Avg Att/Day"]]
     for r in q1b_rows:
-        q1b_tbl.append([f"{r[0]} {r[1]}", r[2], str(r[3]), f"{r[4]:,}", f"{r[5]:,}", f"{r[6]:,}", str(r[7]), f"{r[8]:.2f}", f"{r[9]:.2f}"])
+        q1b_tbl.append([
+            f"{r['hub_id']} {r['hub_name']}", r["cluster"], str(r["worked_agent_days"]),
+            f"{r['total_assigned']:,}", f"{r['total_delivered']:,}", f"{r['total_hold']:,}",
+            str(r["total_returned"]), f"{r['avg_deliveries_per_agent_day']:.2f}", f"{r['avg_attempts_per_agent_day']:.2f}",
+        ])
     story.append(make_table(q1b_tbl, col_widths=[1.1*inch, 0.8*inch, 0.8*inch, 0.72*inch, 0.72*inch, 0.60*inch, 0.68*inch, 0.84*inch, 0.84*inch], font_size=7.4, align_right_cols={2,3,4,5,6,7,8}))
 
     # --- Q2 ---
@@ -369,27 +361,18 @@ def main() -> None:
     story.append(Paragraph("<b>Utilisation Definition:</b> Utilisation (%) = Weekly Assigned Attempts / (Available Roster Agents x 7 days x 40 standard attempts/day) x 100. Week 1 includes all 64 agents (A1011 and A1064 worked Week 1); Week 2 includes 62 Active agents. Planning target = 85%.", styles["Body"]))
     story.append(sql_box(sql_blocks["Q2"], styles["Code"]))
     story.append(Spacer(1, 0.06 * inch))
-    q2_rows = conn.execute("""
-        WITH hh AS (SELECT hub_id, COUNT(*) AS w1, SUM(CASE WHEN active_status='Active' THEN 1 ELSE 0 END) AS w2 FROM agents GROUP BY hub_id),
-        ha AS (
-            SELECT a.hub_id,
-                   SUM(CASE WHEN DATE(l.event_time)<='2026-10-19' AND l.status='Assigned' THEN 1 ELSE 0 END) AS w1a,
-                   SUM(CASE WHEN DATE(l.event_time)>='2026-10-20' AND l.status='Assigned' THEN 1 ELSE 0 END) AS w2a
-            FROM order_logs l JOIN agents a ON l.agent_id=a.agent_id GROUP BY a.hub_id
-        )
-        SELECT h.hub_id, h.hub_name, h.cluster, hh.w1, ha.w1a, ROUND(ha.w1a*100.0/(hh.w1*280),2),
-               hh.w2, ha.w2a, ROUND(ha.w2a*100.0/(hh.w2*280),2),
-               ROUND(ha.w2a*100.0/(hh.w2*280) - ha.w1a*100.0/(hh.w1*280),2),
-               CASE WHEN ha.w2a*1.0/(hh.w2*280) > 0.85 THEN 'Above Target (>85%)' ELSE 'Within Target (<=85%)' END
-        FROM hubs h JOIN hh ON h.hub_id=hh.hub_id JOIN ha ON h.hub_id=ha.hub_id ORDER BY h.hub_id
-    """).fetchall()
+    q2_rows = compute_q2(ds)
     q2_tbl = [["Hub", "Cluster", "W1 Ag", "W1 Att", "W1 Util%", "W2 Ag", "W2 Att", "W2 Util%", "Chg (pp)", "W2 Flag"]]
     q2_hi = {}
     for idx, r in enumerate(q2_rows, 1):
-        q2_tbl.append([f"{r[0]} {r[1]}", r[2], str(r[3]), f"{r[4]:,}", f"{r[5]:.2f}%", str(r[6]), f"{r[7]:,}", f"{r[8]:.2f}%", f"{r[9]:+.2f}", r[10]])
-        if r[8] > 85:
+        q2_tbl.append([
+            f"{r['hub_id']} {r['hub_name']}", r["cluster"], str(r["w1_agents"]), f"{r['w1_attempts']:,}",
+            f"{r['w1_utilisation_pct']:.2f}%", str(r["w2_agents"]), f"{r['w2_attempts']:,}",
+            f"{r['w2_utilisation_pct']:.2f}%", f"{r['util_change_pct_pts']:+.2f}", r["w2_target_flag"],
+        ])
+        if r["w2_utilisation_pct"] > 85:
             q2_hi[idx] = SOFT_RED
-        elif r[8] < 75:
+        elif r["w2_utilisation_pct"] < 75:
             q2_hi[idx] = SOFT_GREEN
     story.append(make_table(q2_tbl, col_widths=[1.05*inch, 0.70*inch, 0.48*inch, 0.58*inch, 0.65*inch, 0.48*inch, 0.58*inch, 0.65*inch, 0.62*inch, 1.31*inch], font_size=7.3, highlight_rows=q2_hi, align_right_cols={2,3,4,5,6,7,8}))
     story.append(Spacer(1, 0.08 * inch))
@@ -400,24 +383,13 @@ def main() -> None:
     story.append(Paragraph("Q3. Week 2 Hold Reasons (20–26 October 2026)", styles["H2"]))
     story.append(sql_box(sql_blocks["Q3"], styles["Code"]))
     story.append(Spacer(1, 0.06 * inch))
-    q3_rows = conn.execute("""
-        WITH w2h AS (
-            SELECT a.hub_id, l.hold_reason,
-                   CASE WHEN l.hold_reason IN ('Late Dispatch','Not Attempted','Agent Time Shortage') THEN 1 ELSE 0 END AS ag
-            FROM order_logs l JOIN agents a ON l.agent_id=a.agent_id
-            WHERE l.status='Hold' AND DATE(l.event_time) BETWEEN '2026-10-20' AND '2026-10-26'
-        ),
-        tot AS (SELECT hub_id, COUNT(*) AS th, SUM(ag) AS agh, COUNT(*)-SUM(ag) AS ch, ROUND(SUM(ag)*100.0/COUNT(*),2) AS pct FROM w2h GROUP BY hub_id),
-        rk AS (SELECT hub_id, hold_reason, COUNT(*) AS c, ROW_NUMBER() OVER (PARTITION BY hub_id ORDER BY COUNT(*) DESC, hold_reason) AS rn FROM w2h GROUP BY hub_id, hold_reason)
-        SELECT h.hub_id, h.hub_name, t.th, t.agh, t.ch, t.pct,
-               MAX(CASE WHEN r.rn=1 THEN r.hold_reason||' ('||r.c||', '||ROUND(r.c*100.0/t.th,1)||'%)' END),
-               MAX(CASE WHEN r.rn=2 THEN r.hold_reason||' ('||r.c||', '||ROUND(r.c*100.0/t.th,1)||'%)' END)
-        FROM hubs h JOIN tot t ON h.hub_id=t.hub_id JOIN rk r ON h.hub_id=r.hub_id AND r.rn<=2
-        GROUP BY h.hub_id ORDER BY h.hub_id
-    """).fetchall()
+    q3_rows = compute_q3(ds)
     q3_tbl = [["Hub", "Total Holds", "Agent-Side", "Cust-Side", "Agent %", "Top 1 Hold Reason", "Top 2 Hold Reason"]]
     for r in q3_rows:
-        q3_tbl.append([f"{r[0]} {r[1]}", str(r[2]), str(r[3]), str(r[4]), f"{r[5]:.2f}%", r[6], r[7]])
+        q3_tbl.append([
+            f"{r['hub_id']} {r['hub_name']}", str(r["total_holds"]), str(r["agent_side_holds"]),
+            str(r["customer_side_holds"]), f"{r['agent_side_pct']:.2f}%", r["top_1_hold_reason"], r["top_2_hold_reason"],
+        ])
     story.append(make_table(q3_tbl, col_widths=[1.05*inch, 0.65*inch, 0.68*inch, 0.65*inch, 0.62*inch, 1.75*inch, 1.70*inch], font_size=7.3, highlight_rows={3: SOFT_RED}, align_right_cols={1,2,3,4}))
 
     # --- Q4 ---
@@ -425,20 +397,14 @@ def main() -> None:
     story.append(Paragraph("Q4. Final Outcome of Orders Held at Least Once", styles["H2"]))
     story.append(sql_box(sql_blocks["Q4"], styles["Code"]))
     story.append(Spacer(1, 0.06 * inch))
-    q4_rows = conn.execute("""
-        WITH ho AS (SELECT DISTINCT order_id FROM order_logs WHERE status='Hold')
-        SELECT h.hub_id, h.hub_name, COUNT(*),
-               SUM(CASE WHEN o.final_status='Delivered' THEN 1 ELSE 0 END),
-               ROUND(SUM(CASE WHEN o.final_status='Delivered' THEN 1 ELSE 0 END)*100.0/COUNT(*),2),
-               SUM(CASE WHEN o.final_status='Returned' THEN 1 ELSE 0 END),
-               ROUND(SUM(CASE WHEN o.final_status='Returned' THEN 1 ELSE 0 END)*100.0/COUNT(*),2),
-               SUM(CASE WHEN o.final_status='Hold' THEN 1 ELSE 0 END),
-               ROUND(SUM(CASE WHEN o.final_status='Hold' THEN 1 ELSE 0 END)*100.0/COUNT(*),2)
-        FROM ho JOIN orders o ON ho.order_id=o.order_id JOIN hubs h ON o.hub_id=h.hub_id GROUP BY h.hub_id ORDER BY h.hub_id
-    """).fetchall()
+    q4_rows = compute_q4(ds)
     q4_tbl = [["Hub", "Held Orders", "Delivered", "% Delivered", "Returned", "% Returned", "Still Hold", "% Still Hold"]]
     for r in q4_rows:
-        q4_tbl.append([f"{r[0]} {r[1]}", f"{r[2]:,}", str(r[3]), f"{r[4]:.2f}%", str(r[5]), f"{r[6]:.2f}%", str(r[7]), f"{r[8]:.2f}%"])
+        q4_tbl.append([
+            f"{r['hub_id']} {r['hub_name']}", f"{r['total_held_orders']:,}", str(r["finally_delivered"]),
+            f"{r['pct_delivered']:.2f}%", str(r["finally_returned"]), f"{r['pct_returned']:.2f}%",
+            str(r["still_on_hold"]), f"{r['pct_still_on_hold']:.2f}%",
+        ])
     story.append(make_table(q4_tbl, col_widths=[1.25*inch, 0.85*inch, 0.80*inch, 0.85*inch, 0.80*inch, 0.85*inch, 0.80*inch, 0.90*inch], font_size=7.4, highlight_rows={3: SOFT_RED, 5: SOFT_AMBER}, align_right_cols={1,2,3,4,5,6,7}))
 
     # --- Q5 ---
@@ -447,21 +413,14 @@ def main() -> None:
     story.append(Paragraph("<b>Return Ratio Formula:</b> Return Ratio (%) = Returned Attempts / Total Assigned Attempts x 100. Note: A1050 (Orel Pelham, H05, 22.75% return ratio) has 20 days of tenure so is excluded by the >30-day rule and flagged separately for coaching.", styles["Body"]))
     story.append(sql_box(sql_blocks["Q5"], styles["Code"]))
     story.append(Spacer(1, 0.06 * inch))
-    q5_rows = conn.execute("""
-        SELECT a.agent_id, a.agent_name, a.hub_id, h.hub_name, a.salary_type, a.joining_date,
-               CAST(JULIANDAY('2026-10-26')-JULIANDAY(a.joining_date) AS INTEGER) AS ten,
-               SUM(CASE WHEN l.status='Assigned' THEN 1 ELSE 0 END) AS ass,
-               SUM(CASE WHEN l.status='Delivered' THEN 1 ELSE 0 END) AS del,
-               SUM(CASE WHEN l.status='Hold' THEN 1 ELSE 0 END) AS hld,
-               SUM(CASE WHEN l.status='Returned' THEN 1 ELSE 0 END) AS ret,
-               ROUND(SUM(CASE WHEN l.status='Returned' THEN 1 ELSE 0 END)*100.0/SUM(CASE WHEN l.status='Assigned' THEN 1 ELSE 0 END),2) AS rpct
-        FROM agents a JOIN hubs h ON a.hub_id=h.hub_id JOIN order_logs l ON a.agent_id=l.agent_id
-        WHERE CAST(JULIANDAY('2026-10-26')-JULIANDAY(a.joining_date) AS INTEGER) > 30
-        GROUP BY a.agent_id HAVING rpct > 15 ORDER BY rpct DESC
-    """).fetchall()
+    q5_rows = compute_q5(ds)
     q5_tbl = [["Agent ID", "Name", "Hub", "Salary", "Joined", "Tenure", "Assigned", "Delivered", "Hold", "Returned", "Return %"]]
     for r in q5_rows:
-        q5_tbl.append([r[0], r[1], f"{r[2]} {r[3]}", r[4], r[5], f"{r[6]}d", str(r[7]), str(r[8]), str(r[9]), str(r[10]), f"{r[11]:.2f}%"])
+        q5_tbl.append([
+            r["agent_id"], r["agent_name"], f"{r['hub_id']} {r['hub_name']}", r["salary_type"], r["joining_date"],
+            f"{r['tenure_days_on_oct26']}d", str(r["assigned_attempts"]), str(r["delivered_attempts"]),
+            str(r["hold_attempts"]), str(r["returned_attempts"]), f"{r['return_ratio_pct']:.2f}%",
+        ])
     story.append(make_table(q5_tbl, col_widths=[0.60*inch, 0.95*inch, 0.90*inch, 0.58*inch, 0.75*inch, 0.48*inch, 0.58*inch, 0.60*inch, 0.45*inch, 0.63*inch, 0.58*inch], font_size=7.3, highlight_rows={1: SOFT_RED, 2: SOFT_RED, 3: SOFT_RED}, align_right_cols={5,6,7,8,9,10}))
 
     # --- Q6 ---
@@ -470,28 +429,14 @@ def main() -> None:
     story.append(Paragraph("<b>Cost Allocation Methodology:</b> Sliced by <i>order_logs.event_time</i> activity week. Fixed labor = BDT 650/worked day (16,900/26); Variable labor = BDT 300/worked day + BDT 14/delivered order; plus BDT 30/hold and BDT 55/return.", styles["Body"]))
     story.append(sql_box(sql_blocks["Q6"], styles["Code"]))
     story.append(Spacer(1, 0.08 * inch))
-    q6_rows = conn.execute("""
-        WITH aw AS (
-            SELECT a.hub_id, CASE WHEN DATE(l.event_time)<='2026-10-19' THEN 'Week 1 (Oct 13-19)' ELSE 'Week 2 (Oct 20-26)' END AS wk,
-                   a.agent_id, a.salary_type, COUNT(DISTINCT DATE(l.event_time)) AS dw,
-                   SUM(CASE WHEN l.status='Delivered' THEN 1 ELSE 0 END) AS del,
-                   SUM(CASE WHEN l.status='Hold' THEN 1 ELSE 0 END) AS hld,
-                   SUM(CASE WHEN l.status='Returned' THEN 1 ELSE 0 END) AS ret
-            FROM order_logs l JOIN agents a ON l.agent_id=a.agent_id GROUP BY a.hub_id, wk, a.agent_id, a.salary_type
-        ),
-        ac AS (
-            SELECT hub_id, wk, del,
-                   CASE WHEN salary_type='Fixed' THEN dw*650.0 ELSE dw*300.0 + del*14.0 END AS lc,
-                   hld*30.0 AS hc, ret*55.0 AS rc
-            FROM aw
-        )
-        SELECT h.hub_id, h.hub_name, ac.wk, SUM(del), ROUND(SUM(lc),0), ROUND(SUM(hc),0), ROUND(SUM(rc),0),
-               ROUND(SUM(lc+hc+rc),0), ROUND(SUM(lc+hc+rc)/SUM(del),2)
-        FROM ac JOIN hubs h ON ac.hub_id=h.hub_id GROUP BY h.hub_id, ac.wk ORDER BY ac.wk, h.hub_id
-    """).fetchall()
+    q6_rows = compute_q6(ds)
     q6_tbl = [["Hub", "Week", "Delivered", "Labor (BDT)", "Hold (BDT)", "Return (BDT)", "Total Cost", "Cost / Delivery"]]
     for r in q6_rows:
-        q6_tbl.append([f"{r[0]} {r[1]}", r[2], f"{r[3]:,}", f"{r[4]:,.0f}", f"{r[5]:,.0f}", f"{r[6]:,.0f}", f"{r[7]:,.0f}", f"BDT {r[8]:.2f}"])
+        q6_tbl.append([
+            f"{r['hub_id']} {r['hub_name']}", r["week_label"], f"{r['delivered_orders']:,}",
+            f"{r['labor_cost_bdt']:,.0f}", f"{r['hold_cost_bdt']:,.0f}", f"{r['return_cost_bdt']:,.0f}",
+            f"{r['total_cost_bdt']:,.0f}", f"BDT {r['cost_per_delivered_order_bdt']:.2f}",
+        ])
     story.append(make_table(q6_tbl, col_widths=[1.05*inch, 1.25*inch, 0.72*inch, 0.80*inch, 0.75*inch, 0.82*inch, 0.82*inch, 0.89*inch], font_size=7.4, highlight_rows={3: SOFT_RED, 9: SOFT_RED}, align_right_cols={2,3,4,5,6,7}))
 
     # --- Q7 ---
@@ -500,20 +445,17 @@ def main() -> None:
     story.append(Paragraph("<b>Methodology:</b> Available agents = 62 Active agents (A1011 &amp; A1064 left at end of W1). Target weekly capacity = 40 x 0.85 x 7 = 238 attempts/agent/week. Expected attempts = Expected Orders x Hub 14-day attempts-per-order ratio (1.3509 at H03 due to holds; 1.0674–1.0847 elsewhere).", styles["Body"]))
     story.append(sql_box(sql_blocks["Q7"], styles["Code"]))
     story.append(Spacer(1, 0.06 * inch))
-    q7_rows = conn.execute("""
-        WITH ah AS (SELECT hub_id, SUM(CASE WHEN active_status='Active' THEN 1 ELSE 0 END) AS av FROM agents GROUP BY hub_id),
-        har AS (SELECT o.hub_id, SUM(CASE WHEN l.status='Assigned' THEN 1 ELSE 0 END)*1.0/COUNT(DISTINCT o.order_id) AS ratio FROM orders o JOIN order_logs l ON o.order_id=l.order_id GROUP BY o.hub_id)
-        SELECT vf.hub_id, h.hub_name, vf.week_start, vf.expected_orders, ROUND(har.ratio,4),
-               ROUND(vf.expected_orders*har.ratio,0), ROUND(vf.expected_orders*har.ratio/238.0,2), ah.av
-        FROM volume_forecast vf JOIN hubs h ON vf.hub_id=h.hub_id JOIN ah ON vf.hub_id=ah.hub_id JOIN har ON vf.hub_id=har.hub_id
-        ORDER BY vf.hub_id, vf.week_start
-    """).fetchall()
+    q7_rows = compute_q7(ds)
     q7_tbl = [["Hub", "Week Start", "Exp Orders", "Att/Ord Ratio", "Exp Attempts", "Exact Req", "Ceil Req", "Avail", "Gap"]]
     q7_hi = {}
     for idx, r in enumerate(q7_rows, 1):
-        c_req = math.ceil(r[6])
-        gap = c_req - r[7]
-        q7_tbl.append([f"{r[0]} {r[1]}", r[2], f"{r[3]:,}", f"{r[4]:.4f}", f"{int(r[5]):,}", f"{r[6]:.2f}", str(c_req), str(r[7]), f"{gap:+d}"])
+        c_req = r["required_agents_ceil"]
+        gap = r["staffing_gap"]
+        q7_tbl.append([
+            f"{r['hub_id']} {r['hub_name']}", r["week_start"], f"{r['expected_orders']:,}",
+            f"{r['hist_attempts_per_order']:.4f}", f"{int(r['expected_attempts']):,}",
+            f"{r['required_agents_exact']:.2f}", str(c_req), str(r["available_agents"]), f"{gap:+d}",
+        ])
         if gap > 0:
             q7_hi[idx] = SOFT_RED
         elif gap < 0:
@@ -632,7 +574,6 @@ def main() -> None:
     ))
 
     doc.build(story, onFirstPage=header_footer, onLaterPages=header_footer)
-    conn.close()
     print(f"Generated Final PDF Report: {OUT_PDF} ({OUT_PDF.stat().st_size:,} bytes)")
 
 

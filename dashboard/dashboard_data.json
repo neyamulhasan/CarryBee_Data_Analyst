@@ -4753,7 +4753,7 @@
       "delivered_attempts": 310,
       "hold_attempts": 131,
       "returned_attempts": 39,
-      "return_ratio_pct": 8.13
+      "return_ratio_pct": 8.12
     },
     {
       "agent_id": "A1034",
@@ -4924,20 +4924,6 @@
       "return_ratio_pct": 5.66
     },
     {
-      "agent_id": "A1019",
-      "hub_id": "H02",
-      "hub_name": "Lakeview",
-      "cluster": "Cluster A",
-      "salary_type": "Fixed",
-      "tenure_days": 836,
-      "active_status": "Active",
-      "assigned_attempts": 320,
-      "delivered_attempts": 276,
-      "hold_attempts": 26,
-      "returned_attempts": 18,
-      "return_ratio_pct": 5.63
-    },
-    {
       "agent_id": "A1039",
       "hub_id": "H04",
       "hub_name": "Hillcrest",
@@ -4950,6 +4936,20 @@
       "hold_attempts": 40,
       "returned_attempts": 25,
       "return_ratio_pct": 5.63
+    },
+    {
+      "agent_id": "A1019",
+      "hub_id": "H02",
+      "hub_name": "Lakeview",
+      "cluster": "Cluster A",
+      "salary_type": "Fixed",
+      "tenure_days": 836,
+      "active_status": "Active",
+      "assigned_attempts": 320,
+      "delivered_attempts": 276,
+      "hold_attempts": 26,
+      "returned_attempts": 18,
+      "return_ratio_pct": 5.62
     },
     {
       "agent_id": "A1060",
@@ -5658,7 +5658,7 @@
       "required_exact": 10.25,
       "required_ceil": 11,
       "staffing_gap": 2,
-      "status_quo_util_pct": 96.81,
+      "status_quo_util_pct": 96.82,
       "strategy_a_fte": 10.2,
       "strategy_a_attempts": 2440,
       "strategy_a_util_pct": 85.42
@@ -5978,7 +5978,7 @@
       "required_exact": 7.03,
       "required_ceil": 8,
       "staffing_gap": -3,
-      "status_quo_util_pct": 54.31,
+      "status_quo_util_pct": 54.32,
       "strategy_a_fte": 9.0,
       "strategy_a_attempts": 1673,
       "strategy_a_util_pct": 66.38

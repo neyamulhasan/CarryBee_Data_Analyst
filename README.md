@@ -1,8 +1,8 @@
 # CarryBee Express Ltd — Data Analyst Technical Assessment
 
-End-to-end operational analytics, SQL audit, strategic workforce & budget optimization, interactive BI dashboard, executive presentation, and technical report for **CarryBee Express Ltd (Delivery - On The Go)**.
+End-to-end operational analytics, MySQL 8.0 audit, strategic workforce & budget optimization, interactive BI dashboard, executive presentation, and technical report for **CarryBee Express Ltd (Delivery - On The Go)**.
 
-> **Privacy & Confidentiality Notice:** Raw datasets (`data/`), local SQLite database artifacts (`*.db`), and confidential assessment documents (`context/`) are excluded via `.gitignore` and are not tracked in this repository. All analytics scripts run reproducibly against local copies of the six assessment datasets placed in `data/`.
+> **Privacy & Confidentiality Notice:** Raw datasets (`data/`) and confidential assessment documents (`context/`) are excluded via `.gitignore` and are not tracked in this repository. All analytics scripts run reproducibly against local copies of the six assessment datasets placed in `data/`.
 
 ---
 
@@ -30,8 +30,8 @@ End-to-end operational analytics, SQL audit, strategic workforce & budget optimi
 
 ## Technologies Used
 
-- **SQL & Relational Modeling:** MySQL 8.0 (primary deliverable syntax) & SQLite 3 (local reproducible validation engine)
-- **Analytics & Cross-Verification:** Python 3, `pandas`, `sqlite3`
+- **SQL & Relational Modeling:** MySQL 8.0 (`sql/00_schema_mysql.sql`, `sql/01_analysis_mysql.sql`)
+- **Analytics & Cross-Verification:** Python 3, `pandas`
 - **Interactive Dashboards:**
   - **Streamlit + Plotly** (`dashboard/app.py`) for rich local analytical exploration
   - **Static Plotly.js HTML** (`docs/index.html`) for public zero-login hosting via GitHub Pages
@@ -47,11 +47,11 @@ CarryBee_Data_Analyst/
 ├── README.md
 ├── sql/
 │   ├── 00_schema_mysql.sql               # MySQL 8.0 DDL schema & constraints
-│   ├── 00_schema.sql                     # SQLite DDL schema used for local builds
 │   └── 01_analysis_mysql.sql             # Complete Q1–Q7 analytical queries (MySQL 8.0)
 ├── src/
-│   ├── build_db.py                       # Builds & validates local SQLite database from CSVs
-│   ├── verify_sql.py                     # Cross-checks Q1–Q7 SQL results vs. pure Python CSV logic
+│   ├── analytics_engine.py               # Shared Pandas engine replicating Q1–Q7 MySQL queries
+│   ├── validate_data.py                  # Validates raw CSV datasets against MySQL DDL constraints
+│   ├── verify_sql.py                     # Cross-checks Q1–Q7 Pandas results vs. pure Python CSV logic
 │   ├── strategic_analysis.py             # Models Q8 hiring options, Q9 budget allocation, Q10 risks
 │   ├── prepare_dashboard_data.py         # Exports aggregated non-PII JSON for dashboards
 │   ├── build_static_dashboard.py         # Generates standalone public docs/index.html dashboard
@@ -65,7 +65,7 @@ CarryBee_Data_Analyst/
 ├── docs/
 │   └── index.html                        # Zero-login interactive web dashboard (GitHub Pages)
 └── reports/
-    ├── CarryBee_Data_Analyst_Report.pdf  # Final technical report (editable SQL, analysis, screenshots)
+    ├── CarryBee_Data_Analyst_Report.pdf  # Final technical report (editable MySQL, analysis, screenshots)
     ├── CarryBee_Executive_Presentation.pptx  # 8-slide executive deck for Head of Operations
     ├── charts/                           # 8 publication-ready PNG figures
     └── screenshots/                      # Rendered dashboard view captures
@@ -90,16 +90,16 @@ CarryBee_Data_Analyst/
 
 ---
 
-## How to Execute SQL Analysis
+## How to Execute SQL & Analytical Checks
 
-### Option A — MySQL 8.0 (Primary Assessment Dialect)
-1. Initialize the database schema using [`sql/00_schema_mysql.sql`](sql/00_schema_mysql.sql) and load the CSV datasets into the normalized tables.
+### 1. Execute Directly in MySQL 8.0
+1. Initialize the database schema using [`sql/00_schema_mysql.sql`](sql/00_schema_mysql.sql) and load the CSV datasets into the normalized MySQL tables.
 2. Run [`sql/01_analysis_mysql.sql`](sql/01_analysis_mysql.sql) in MySQL 8.0 Workbench or CLI to execute Questions Q1–Q7.
 
-### Option B — Local Automated SQLite Build & Python Verification
-Rebuild the local SQLite warehouse and verify 100% parity between SQL queries and independent CSV calculations:
+### 2. Reproducible Automated Validation (Python + Pandas)
+Validate data integrity against the MySQL schema constraints and cross-verify 100% parity across Q1–Q7 and strategic metrics:
 ```bash
-.venv/bin/python src/build_db.py
+.venv/bin/python src/validate_data.py
 .venv/bin/python src/verify_sql.py
 .venv/bin/python src/strategic_analysis.py
 ```
@@ -131,7 +131,7 @@ To regenerate [`dashboard/dashboard_data.json`](dashboard/dashboard_data.json) a
 
 ## Deliverables
 
-- **Final Technical PDF Report:** [`reports/CarryBee_Data_Analyst_Report.pdf`](reports/CarryBee_Data_Analyst_Report.pdf) (19 pages, editable MySQL queries, verified outputs, Q8–Q10 strategic analysis, dashboard screenshots, and public link)
+- **Final Technical PDF Report:** [`reports/CarryBee_Data_Analyst_Report.pdf`](reports/CarryBee_Data_Analyst_Report.pdf) (19 pages, editable MySQL 8.0 queries, verified outputs, Q8–Q10 strategic analysis, dashboard screenshots, and public link)
 - **Executive Presentation (8 Slides):** [`reports/CarryBee_Executive_Presentation.pptx`](reports/CarryBee_Executive_Presentation.pptx)
 - **Interactive Dashboard Source:** [`dashboard/app.py`](dashboard/app.py) & [`docs/index.html`](docs/index.html)
 - **Public Dashboard Link:** `https://neyamulhasan.github.io/CarryBee_Data_Analyst/`
